@@ -1,0 +1,14 @@
+{
+  "categories": [
+    {"id": "bts-grupales", "name": "Álbumes grupales de BTS", "icon": "♫", "gifts": []},
+    {"id": "bts-versiones", "name": "Versiones faltantes de álbumes", "icon": "✧", "gifts": []},
+    {"id": "bts-individuales", "name": "Álbumes individuales de BTS", "icon": "♪", "gifts": []},
+    {"id": "libros", "name": "Libros", "icon": "❦", "gifts": []},
+    {"id": "tecnologia", "name": "Tecnología", "icon": "✦", "gifts": []},
+    {"id": "papeleria", "name": "Papelería", "icon": "✎", "gifts": []},
+    {"id": "merch", "name": "Merch y coleccionables", "icon": "☆", "gifts": []},
+    {"id": "ropa", "name": "Ropa y accesorios (talla M)", "icon": "♡", "gifts": []},
+    {"id": "belleza", "name": "Maquillaje y belleza", "icon": "✿", "gifts": []},
+    {"id": "otros", "name": "Otros regalos", "icon": "♥", "gifts": []}
+  ]
+}
