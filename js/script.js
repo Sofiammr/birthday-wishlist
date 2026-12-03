@@ -5,6 +5,7 @@ const navigation = document.querySelector("#category-nav");
 const categoryList = document.querySelector("#category-list");
 const status = document.querySelector("#catalog-status");
 const giftTemplate = document.querySelector("#gift-template");
+const placeholder = "./img/placeholder.png";
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -31,17 +32,19 @@ function createGift(gift, headingLevel) {
   const column = element("div", "col");
   const card = giftTemplate.content.cloneNode(true);
   const image = card.querySelector("img");
-  const source = webUrl(gift.image);
-  if (source) {
-    image.alt = gift.imageAlt ?? "";
-    image.addEventListener("error", () => image.remove(), { once: true });
-    image.src = source;
-  } else {
-    image.remove();
-  }
+  const source = webUrl(gift.image) || placeholder;
+  image.alt = gift.imageAlt ?? "";
+  image.addEventListener("error", () => {
+    image.alt = "";
+    image.src = placeholder;
+  }, { once: true });
+  image.src = source;
 
   card.querySelector(".card-title").replaceWith(element(headingLevel, "card-title h5", gift.name));
-  card.querySelector(".card-text").textContent = gift.description ?? "";
+  const details = card.querySelector(".card-text");
+  const metadata = [gift.author, gift.artist, gift.version, gift.size && `Talla ${gift.size}`, gift.description];
+  details.textContent = metadata.filter(Boolean).join(" · ");
+  details.hidden = !details.textContent;
   const link = card.querySelector("a");
   const href = webUrl(gift.url);
   if (href) link.href = href;
@@ -53,7 +56,7 @@ function createGift(gift, headingLevel) {
 function groupGifts(gifts) {
   const groups = new Map();
   for (const gift of gifts) {
-    const label = gift.group?.trim() || "";
+    const label = (gift.subcategory ?? gift.group)?.trim() || "";
     if (!groups.has(label)) groups.set(label, []);
     groups.get(label).push(gift);
   }
@@ -69,31 +72,50 @@ function createCategory(category) {
   summary.append(icon, element("span", "", category.name));
   const body = element("div", "category-body");
   details.append(summary, body);
+  if (category.note) body.append(element("p", "category-note", category.note));
+
+  const subnav = element("nav", "subcategory-nav d-flex flex-wrap gap-2");
+  subnav.setAttribute("aria-label", `Subcategorías de ${category.name}`);
+  body.append(subnav);
 
   const link = element("a", "nav-link-pill", category.name);
   link.href = "#" + category.id;
 
   const entries = [];
-  for (const [label, gifts] of groupGifts(category.gifts)) {
+  for (const [index, [label, gifts]] of [...groupGifts(category.gifts)].entries()) {
     const section = element("div", "gift-group");
-    if (label) section.append(element("h3", "h6", label));
+    let groupLink;
+    if (label) {
+      const heading = element("h3", "h6", label);
+      heading.id = `${category.id}-grupo-${index + 1}`;
+      heading.tabIndex = -1;
+      section.append(heading);
+      groupLink = element("a", "nav-link-pill", label);
+      groupLink.href = "#" + heading.id;
+      groupLink.addEventListener("click", () => heading.focus({ preventScroll: true }));
+      subnav.append(groupLink);
+    }
     const grid = element("div", "row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3");
     const cards = gifts.map(gift => {
       const node = createGift(gift, label ? "h4" : "h3");
-      const keywords = normalize([gift.name, gift.description, label, category.name].join(" "));
+      const keywords = normalize([
+        gift.name, gift.description, gift.author, gift.artist, gift.version, gift.size,
+        label, category.name, ...(category.keywords ?? [])
+      ].join(" "));
       grid.append(node);
       return { node, keywords };
     });
     section.append(grid);
     body.append(section);
-    entries.push({ section, cards });
+    entries.push({ section, cards, groupLink });
   }
 
   if (!entries.length) {
     body.append(element("p", "empty-category", "Todavía no hay regalos en esta categoría."));
   }
 
-  return { details, link, entries, summary };
+  subnav.hidden = !subnav.childElementCount;
+  return { details, link, entries, summary, subnav };
 }
 
 function initCatalog(categories) {
@@ -104,11 +126,12 @@ function initCatalog(categories) {
 
   function openFromHash(shouldScroll = false) {
     active?.link.removeAttribute("aria-current");
-    active = views.find(view => "#" + view.details.id === location.hash && !view.details.hidden);
+    const target = document.getElementById(location.hash.slice(1));
+    active = views.find(view => target && view.details.contains(target) && !view.details.hidden);
     if (!active) return;
     active.details.open = true;
     active.link.setAttribute("aria-current", "location");
-    if (shouldScroll) active.details.scrollIntoView();
+    if (shouldScroll) target.scrollIntoView();
   }
 
   for (const view of views) {
@@ -134,7 +157,7 @@ function initCatalog(categories) {
     let total = 0;
     for (const [index, view] of views.entries()) {
       let count = 0;
-      for (const { section, cards } of view.entries) {
+      for (const { section, cards, groupLink } of view.entries) {
         let groupCount = 0;
         for (const { node, keywords } of cards) {
           const matches = terms.every(term => keywords.includes(term));
@@ -142,9 +165,11 @@ function initCatalog(categories) {
           if (matches) groupCount++;
         }
         section.hidden = groupCount === 0;
+        if (groupLink) groupLink.hidden = section.hidden;
         count += groupCount;
       }
       total += count;
+      view.subnav.hidden = !view.entries.some(({ groupLink }) => groupLink && !groupLink.hidden);
       view.details.hidden = view.link.hidden = Boolean(query) && count === 0;
       if (query) view.details.open = count > 0;
       else if (previousOpen) view.details.open = previousOpen[index];

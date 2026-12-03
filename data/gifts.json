@@ -1,14 +1,1469 @@
 {
   "categories": [
-    {"id": "bts-grupales", "name": "Álbumes grupales de BTS", "icon": "♫", "gifts": []},
-    {"id": "bts-versiones", "name": "Versiones faltantes de álbumes", "icon": "✧", "gifts": []},
-    {"id": "bts-individuales", "name": "Álbumes individuales de BTS", "icon": "♪", "gifts": []},
-    {"id": "libros", "name": "Libros", "icon": "❦", "gifts": []},
-    {"id": "tecnologia", "name": "Tecnología", "icon": "✦", "gifts": []},
-    {"id": "papeleria", "name": "Papelería", "icon": "✎", "gifts": []},
-    {"id": "merch", "name": "Merch y coleccionables", "icon": "☆", "gifts": []},
-    {"id": "ropa", "name": "Ropa y accesorios (talla M)", "icon": "♡", "gifts": []},
-    {"id": "belleza", "name": "Maquillaje y belleza", "icon": "✿", "gifts": []},
-    {"id": "otros", "name": "Otros regalos", "icon": "♥", "gifts": []}
+    {
+      "id": "bts-grupales",
+      "name": "Álbumes grupales de BTS",
+      "icon": "♫",
+      "gifts": [
+        {
+          "id": "bts-grupales-2-cool-4-skool-cualquier-version",
+          "name": "2 Cool 4 Skool",
+          "category": "bts-grupales",
+          "subcategory": "Cualquier versión",
+          "image": "./img/portadas/bts-grupales-2-cool-4-skool-cualquier-version.jpg",
+          "artist": "BTS",
+          "version": "Cualquier versión",
+          "imageAlt": "Portada de 2 Cool 4 Skool"
+        },
+        {
+          "id": "bts-grupales-the-most-beautiful-moment-in-life-pt-1-cualquier-version",
+          "name": "The Most Beautiful Moment in Life, Pt. 1",
+          "category": "bts-grupales",
+          "subcategory": "Cualquier versión",
+          "image": "./img/portadas/bts-grupales-the-most-beautiful-moment-in-life-pt-1-cualquier-version.jpg",
+          "artist": "BTS",
+          "version": "Cualquier versión",
+          "imageAlt": "Portada de The Most Beautiful Moment in Life, Pt. 1"
+        },
+        {
+          "id": "bts-grupales-the-most-beautiful-moment-in-life-young-forever-cualquier-version",
+          "name": "The Most Beautiful Moment in Life: Young Forever",
+          "category": "bts-grupales",
+          "subcategory": "Cualquier versión",
+          "image": "./img/placeholder.png",
+          "artist": "BTS",
+          "version": "Cualquier versión"
+        },
+        {
+          "id": "bts-grupales-love-yourself-her-cualquier-version",
+          "name": "Love Yourself: Her",
+          "category": "bts-grupales",
+          "subcategory": "Cualquier versión",
+          "image": "./img/portadas/bts-grupales-love-yourself-her-cualquier-version.jpg",
+          "artist": "BTS",
+          "version": "Cualquier versión",
+          "imageAlt": "Portada de Love Yourself: Her"
+        },
+        {
+          "id": "bts-grupales-love-yourself-tear-cualquier-version",
+          "name": "Love Yourself: Tear",
+          "category": "bts-grupales",
+          "subcategory": "Cualquier versión",
+          "image": "./img/portadas/bts-grupales-love-yourself-tear-cualquier-version.jpg",
+          "artist": "BTS",
+          "version": "Cualquier versión",
+          "imageAlt": "Portada de Love Yourself: Tear"
+        },
+        {
+          "id": "bts-grupales-map-of-the-soul-persona-cualquier-version",
+          "name": "Map of the Soul: Persona",
+          "category": "bts-grupales",
+          "subcategory": "Cualquier versión",
+          "image": "./img/portadas/bts-grupales-map-of-the-soul-persona-cualquier-version.jpg",
+          "artist": "BTS",
+          "version": "Cualquier versión",
+          "imageAlt": "Portada de Map of the Soul: Persona"
+        },
+        {
+          "id": "bts-grupales-be-cualquier-version",
+          "name": "BE",
+          "category": "bts-grupales",
+          "subcategory": "Cualquier versión",
+          "image": "./img/portadas/bts-grupales-be-cualquier-version.jpg",
+          "artist": "BTS",
+          "version": "Cualquier versión",
+          "imageAlt": "Portada de BE"
+        },
+        {
+          "id": "bts-grupales-proof-cualquier-version",
+          "name": "Proof",
+          "category": "bts-grupales",
+          "subcategory": "Cualquier versión",
+          "image": "./img/portadas/bts-grupales-proof-cualquier-version.jpg",
+          "artist": "BTS",
+          "version": "Cualquier versión",
+          "imageAlt": "Portada de Proof"
+        }
+      ],
+      "note": "Preferentemente originales y en formato físico."
+    },
+    {
+      "id": "bts-versiones",
+      "name": "Versiones faltantes de álbumes",
+      "icon": "✧",
+      "gifts": [
+        {
+          "id": "bts-versiones-love-yourself-answer-version-e",
+          "name": "Love Yourself: Answer",
+          "category": "bts-versiones",
+          "subcategory": "Love Yourself: Answer",
+          "image": "./img/placeholder.png",
+          "artist": "BTS",
+          "version": "Versión E"
+        },
+        {
+          "id": "bts-versiones-love-yourself-answer-version-l",
+          "name": "Love Yourself: Answer",
+          "category": "bts-versiones",
+          "subcategory": "Love Yourself: Answer",
+          "image": "./img/placeholder.png",
+          "artist": "BTS",
+          "version": "Versión L"
+        },
+        {
+          "id": "bts-versiones-love-yourself-answer-version-f",
+          "name": "Love Yourself: Answer",
+          "category": "bts-versiones",
+          "subcategory": "Love Yourself: Answer",
+          "image": "./img/placeholder.png",
+          "artist": "BTS",
+          "version": "Versión F"
+        },
+        {
+          "id": "bts-versiones-butter-cream-version",
+          "name": "Butter",
+          "category": "bts-versiones",
+          "subcategory": "Butter",
+          "image": "./img/placeholder.png",
+          "artist": "BTS",
+          "version": "Cream Version"
+        },
+        {
+          "id": "bts-versiones-the-most-beautiful-moment-in-life-pt-2-blue-version",
+          "name": "The Most Beautiful Moment in Life, Pt. 2",
+          "category": "bts-versiones",
+          "subcategory": "The Most Beautiful Moment in Life, Pt. 2",
+          "image": "./img/placeholder.png",
+          "artist": "BTS",
+          "version": "Blue Version"
+        },
+        {
+          "id": "bts-versiones-you-never-walk-alone-right-version",
+          "name": "You Never Walk Alone",
+          "category": "bts-versiones",
+          "subcategory": "You Never Walk Alone",
+          "image": "./img/placeholder.png",
+          "artist": "BTS",
+          "version": "Right Version"
+        },
+        {
+          "id": "bts-versiones-map-of-the-soul-7-version-01",
+          "name": "Map of the Soul: 7",
+          "category": "bts-versiones",
+          "subcategory": "Map of the Soul: 7",
+          "image": "./img/placeholder.png",
+          "artist": "BTS",
+          "version": "Versión 01"
+        },
+        {
+          "id": "bts-versiones-map-of-the-soul-7-version-02",
+          "name": "Map of the Soul: 7",
+          "category": "bts-versiones",
+          "subcategory": "Map of the Soul: 7",
+          "image": "./img/placeholder.png",
+          "artist": "BTS",
+          "version": "Versión 02"
+        },
+        {
+          "id": "bts-versiones-map-of-the-soul-7-version-04",
+          "name": "Map of the Soul: 7",
+          "category": "bts-versiones",
+          "subcategory": "Map of the Soul: 7",
+          "image": "./img/placeholder.png",
+          "artist": "BTS",
+          "version": "Versión 04"
+        },
+        {
+          "id": "bts-versiones-wings-version-w",
+          "name": "Wings",
+          "category": "bts-versiones",
+          "subcategory": "Wings",
+          "image": "./img/placeholder.png",
+          "artist": "BTS",
+          "version": "Versión W"
+        },
+        {
+          "id": "bts-versiones-wings-version-i",
+          "name": "Wings",
+          "category": "bts-versiones",
+          "subcategory": "Wings",
+          "image": "./img/placeholder.png",
+          "artist": "BTS",
+          "version": "Versión I"
+        },
+        {
+          "id": "bts-versiones-wings-version-n",
+          "name": "Wings",
+          "category": "bts-versiones",
+          "subcategory": "Wings",
+          "image": "./img/placeholder.png",
+          "artist": "BTS",
+          "version": "Versión N"
+        }
+      ],
+      "note": "Preferentemente originales y en formato físico."
+    },
+    {
+      "id": "bts-individuales",
+      "name": "Álbumes individuales de BTS",
+      "icon": "♪",
+      "gifts": [
+        {
+          "id": "bts-individuales-indigo",
+          "name": "Indigo",
+          "category": "bts-individuales",
+          "subcategory": "RM",
+          "image": "./img/placeholder.png",
+          "artist": "RM"
+        },
+        {
+          "id": "bts-individuales-right-place-wrong-person",
+          "name": "Right Place, Wrong Person",
+          "category": "bts-individuales",
+          "subcategory": "RM",
+          "image": "./img/placeholder.png",
+          "artist": "RM"
+        },
+        {
+          "id": "bts-individuales-the-astronaut",
+          "name": "The Astronaut",
+          "category": "bts-individuales",
+          "subcategory": "Jin",
+          "image": "./img/portadas/bts-individuales-the-astronaut.jpg",
+          "artist": "Jin",
+          "imageAlt": "Portada de The Astronaut"
+        },
+        {
+          "id": "bts-individuales-happy",
+          "name": "Happy",
+          "category": "bts-individuales",
+          "subcategory": "Jin",
+          "image": "./img/portadas/bts-individuales-happy.jpg",
+          "artist": "Jin",
+          "imageAlt": "Portada de Happy"
+        },
+        {
+          "id": "bts-individuales-echo",
+          "name": "Echo",
+          "category": "bts-individuales",
+          "subcategory": "Jin",
+          "image": "./img/portadas/bts-individuales-echo.jpg",
+          "artist": "Jin",
+          "imageAlt": "Portada de Echo"
+        },
+        {
+          "id": "bts-individuales-d-day",
+          "name": "D-DAY",
+          "category": "bts-individuales",
+          "subcategory": "SUGA / Agust D",
+          "image": "./img/placeholder.png",
+          "artist": "SUGA / Agust D"
+        },
+        {
+          "id": "bts-individuales-jack-in-the-box",
+          "name": "Jack in the Box",
+          "category": "bts-individuales",
+          "subcategory": "j-hope",
+          "image": "./img/placeholder.png",
+          "artist": "j-hope"
+        },
+        {
+          "id": "bts-individuales-hope-on-the-street-vol-1",
+          "name": "Hope on the Street Vol. 1",
+          "category": "bts-individuales",
+          "subcategory": "j-hope",
+          "image": "./img/portadas/bts-individuales-hope-on-the-street-vol-1.jpg",
+          "artist": "j-hope",
+          "imageAlt": "Portada de Hope on the Street Vol. 1"
+        },
+        {
+          "id": "bts-individuales-face",
+          "name": "FACE",
+          "category": "bts-individuales",
+          "subcategory": "Jimin",
+          "image": "./img/placeholder.png",
+          "artist": "Jimin"
+        },
+        {
+          "id": "bts-individuales-layover",
+          "name": "Layover",
+          "category": "bts-individuales",
+          "subcategory": "V",
+          "image": "./img/portadas/bts-individuales-layover.jpg",
+          "artist": "V",
+          "imageAlt": "Portada de Layover"
+        },
+        {
+          "id": "bts-individuales-muse-bloom-version-azul",
+          "name": "MUSE",
+          "category": "bts-individuales",
+          "subcategory": "Jimin",
+          "image": "./img/placeholder.png",
+          "artist": "Jimin",
+          "version": "Bloom Version (azul)"
+        },
+        {
+          "id": "bts-individuales-golden",
+          "name": "GOLDEN",
+          "category": "bts-individuales",
+          "subcategory": "Jungkook",
+          "image": "./img/placeholder.png",
+          "artist": "Jungkook"
+        }
+      ],
+      "note": "Preferentemente originales y en formato físico."
+    },
+    {
+      "id": "libros",
+      "name": "Libros",
+      "icon": "❦",
+      "gifts": [
+        {
+          "id": "libros-el-retrato-de-dorian-gray",
+          "name": "El retrato de Dorian Gray",
+          "category": "libros",
+          "subcategory": "Literatura clásica y gótica",
+          "image": "./img/placeholder.png",
+          "author": "Oscar Wilde"
+        },
+        {
+          "id": "libros-de-profundis",
+          "name": "De profundis",
+          "category": "libros",
+          "subcategory": "Literatura clásica y gótica",
+          "image": "./img/placeholder.png",
+          "author": "Oscar Wilde"
+        },
+        {
+          "id": "libros-frankenstein",
+          "name": "Frankenstein",
+          "category": "libros",
+          "subcategory": "Literatura clásica y gótica",
+          "image": "./img/portadas/libros-frankenstein.jpg",
+          "author": "Mary Shelley",
+          "imageAlt": "Portada de Frankenstein"
+        },
+        {
+          "id": "libros-dracula",
+          "name": "Drácula",
+          "category": "libros",
+          "subcategory": "Literatura clásica y gótica",
+          "image": "./img/placeholder.png",
+          "author": "Bram Stoker"
+        },
+        {
+          "id": "libros-carmilla",
+          "name": "Carmilla",
+          "category": "libros",
+          "subcategory": "Literatura clásica y gótica",
+          "image": "./img/portadas/libros-carmilla.jpg",
+          "author": "Sheridan Le Fanu",
+          "imageAlt": "Portada de Carmilla"
+        },
+        {
+          "id": "libros-cumbres-borrascosas",
+          "name": "Cumbres borrascosas",
+          "category": "libros",
+          "subcategory": "Literatura clásica y gótica",
+          "image": "./img/placeholder.png",
+          "author": "Emily Brontë"
+        },
+        {
+          "id": "libros-el-extrano-caso-del-dr-jekyll-y-mr-hyde",
+          "name": "El extraño caso del Dr. Jekyll y Mr. Hyde",
+          "category": "libros",
+          "subcategory": "Literatura clásica y gótica",
+          "image": "./img/portadas/libros-el-extrano-caso-del-dr-jekyll-y-mr-hyde.jpg",
+          "author": "Robert Louis Stevenson",
+          "imageAlt": "Portada de El extraño caso del Dr. Jekyll y Mr. Hyde"
+        },
+        {
+          "id": "libros-el-fantasma-de-la-opera",
+          "name": "El fantasma de la ópera",
+          "category": "libros",
+          "subcategory": "Literatura clásica y gótica",
+          "image": "./img/portadas/libros-el-fantasma-de-la-opera.jpg",
+          "author": "Gaston Leroux",
+          "imageAlt": "Portada de El fantasma de la ópera"
+        },
+        {
+          "id": "libros-entrevista-con-el-vampiro",
+          "name": "Entrevista con el vampiro",
+          "category": "libros",
+          "subcategory": "Literatura clásica y gótica",
+          "image": "./img/placeholder.png",
+          "author": "Anne Rice"
+        },
+        {
+          "id": "libros-narraciones-extraordinarias",
+          "name": "Narraciones extraordinarias",
+          "category": "libros",
+          "subcategory": "Edgar Allan Poe",
+          "image": "./img/portadas/libros-narraciones-extraordinarias.jpg",
+          "author": "Edgar Allan Poe",
+          "imageAlt": "Portada de Narraciones extraordinarias"
+        },
+        {
+          "id": "libros-cuentos-completos",
+          "name": "Cuentos completos",
+          "category": "libros",
+          "subcategory": "Edgar Allan Poe",
+          "image": "./img/placeholder.png",
+          "author": "Edgar Allan Poe"
+        },
+        {
+          "id": "libros-el-cuervo-y-otros-poemas",
+          "name": "El cuervo y otros poemas",
+          "category": "libros",
+          "subcategory": "Edgar Allan Poe",
+          "image": "./img/portadas/libros-el-cuervo-y-otros-poemas.jpg",
+          "author": "Edgar Allan Poe",
+          "imageAlt": "Portada de El cuervo y otros poemas"
+        },
+        {
+          "id": "libros-cualquier-recopilacion-de-sus-cuentos-o-poemas",
+          "name": "Cualquier recopilación de sus cuentos o poemas",
+          "category": "libros",
+          "subcategory": "Edgar Allan Poe",
+          "image": "./img/placeholder.png",
+          "author": "Edgar Allan Poe"
+        },
+        {
+          "id": "libros-la-metamorfosis",
+          "name": "La metamorfosis",
+          "category": "libros",
+          "subcategory": "Literatura psicológica y existencialista",
+          "image": "./img/placeholder.png",
+          "author": "Franz Kafka"
+        },
+        {
+          "id": "libros-noches-blancas",
+          "name": "Noches blancas",
+          "category": "libros",
+          "subcategory": "Literatura psicológica y existencialista",
+          "image": "./img/placeholder.png",
+          "author": "Fiódor Dostoyevski"
+        },
+        {
+          "id": "libros-indigno-de-ser-humano",
+          "name": "Indigno de ser humano",
+          "category": "libros",
+          "subcategory": "Literatura psicológica y existencialista",
+          "image": "./img/placeholder.png",
+          "author": "Osamu Dazai"
+        },
+        {
+          "id": "libros-la-campana-de-cristal",
+          "name": "La campana de cristal",
+          "category": "libros",
+          "subcategory": "Literatura psicológica y existencialista",
+          "image": "./img/placeholder.png",
+          "author": "Sylvia Plath"
+        },
+        {
+          "id": "libros-demian",
+          "name": "Demian",
+          "category": "libros",
+          "subcategory": "Literatura psicológica y existencialista",
+          "image": "./img/portadas/libros-demian.jpg",
+          "author": "Hermann Hesse",
+          "imageAlt": "Portada de Demian"
+        },
+        {
+          "id": "libros-la-biblioteca-de-la-medianoche",
+          "name": "La biblioteca de la medianoche",
+          "category": "libros",
+          "subcategory": "Literatura contemporánea",
+          "image": "./img/placeholder.png",
+          "author": "Matt Haig"
+        },
+        {
+          "id": "libros-antes-de-que-se-enfrie-el-cafe",
+          "name": "Antes de que se enfríe el café",
+          "category": "libros",
+          "subcategory": "Literatura contemporánea",
+          "image": "./img/placeholder.png",
+          "author": "Toshikazu Kawaguchi"
+        },
+        {
+          "id": "libros-harry-potter-y-la-piedra-filosofal",
+          "name": "Harry Potter y la piedra filosofal",
+          "category": "libros",
+          "subcategory": "Saga Harry Potter",
+          "image": "./img/placeholder.png",
+          "author": "J. K. Rowling",
+          "description": "Libro 1 de la saga."
+        },
+        {
+          "id": "libros-harry-potter-y-la-camara-secreta",
+          "name": "Harry Potter y la cámara secreta",
+          "category": "libros",
+          "subcategory": "Saga Harry Potter",
+          "image": "./img/placeholder.png",
+          "author": "J. K. Rowling",
+          "description": "Libro 2 de la saga."
+        },
+        {
+          "id": "libros-harry-potter-y-el-misterio-del-principe",
+          "name": "Harry Potter y el misterio del príncipe",
+          "category": "libros",
+          "subcategory": "Saga Harry Potter",
+          "image": "./img/placeholder.png",
+          "author": "J. K. Rowling",
+          "description": "Libro 6 de la saga."
+        },
+        {
+          "id": "libros-harry-potter-y-las-reliquias-de-la-muerte",
+          "name": "Harry Potter y las reliquias de la Muerte",
+          "category": "libros",
+          "subcategory": "Saga Harry Potter",
+          "image": "./img/placeholder.png",
+          "author": "J. K. Rowling",
+          "description": "Libro 7 de la saga."
+        },
+        {
+          "id": "libros-animales-fantasticos-y-donde-encontrarlos-libro-de-criaturas-magicas",
+          "name": "Animales fantásticos y dónde encontrarlos",
+          "category": "libros",
+          "subcategory": "Animales fantásticos",
+          "image": "./img/placeholder.png",
+          "author": "J. K. Rowling",
+          "version": "Libro de criaturas mágicas"
+        },
+        {
+          "id": "libros-animales-fantasticos-y-donde-encontrarlos-guion-original",
+          "name": "Animales fantásticos y dónde encontrarlos",
+          "category": "libros",
+          "subcategory": "Animales fantásticos",
+          "image": "./img/placeholder.png",
+          "author": "J. K. Rowling",
+          "version": "Guion original"
+        },
+        {
+          "id": "libros-animales-fantasticos-los-crimenes-de-grindelwald-guion-original",
+          "name": "Animales fantásticos: Los crímenes de Grindelwald",
+          "category": "libros",
+          "subcategory": "Animales fantásticos",
+          "image": "./img/placeholder.png",
+          "author": "J. K. Rowling",
+          "version": "Guion original"
+        },
+        {
+          "id": "libros-animales-fantasticos-los-secretos-de-dumbledore-guion",
+          "name": "Animales fantásticos: Los secretos de Dumbledore",
+          "category": "libros",
+          "subcategory": "Animales fantásticos",
+          "image": "./img/placeholder.png",
+          "author": "J. K. Rowling y Steve Kloves",
+          "version": "Guion"
+        },
+        {
+          "id": "libros-los-juegos-del-hambre",
+          "name": "Los juegos del hambre",
+          "category": "libros",
+          "subcategory": "Saga Los juegos del hambre",
+          "image": "./img/placeholder.png",
+          "author": "Suzanne Collins"
+        },
+        {
+          "id": "libros-en-llamas",
+          "name": "En llamas",
+          "category": "libros",
+          "subcategory": "Saga Los juegos del hambre",
+          "image": "./img/placeholder.png",
+          "author": "Suzanne Collins"
+        },
+        {
+          "id": "libros-sinsajo",
+          "name": "Sinsajo",
+          "category": "libros",
+          "subcategory": "Saga Los juegos del hambre",
+          "image": "./img/placeholder.png",
+          "author": "Suzanne Collins"
+        },
+        {
+          "id": "libros-balada-de-pajaros-cantores-y-serpientes",
+          "name": "Balada de pájaros cantores y serpientes",
+          "category": "libros",
+          "subcategory": "Saga Los juegos del hambre",
+          "image": "./img/placeholder.png",
+          "author": "Suzanne Collins"
+        },
+        {
+          "id": "libros-amanecer-en-la-cosecha",
+          "name": "Amanecer en la cosecha",
+          "category": "libros",
+          "subcategory": "Saga Los juegos del hambre",
+          "image": "./img/placeholder.png",
+          "author": "Suzanne Collins"
+        }
+      ],
+      "note": "Cualquier edición, preferentemente en español. Los libros de una saga pueden ser de ediciones distintas."
+    },
+    {
+      "id": "tecnologia",
+      "name": "Tecnología",
+      "icon": "✦",
+      "gifts": [
+        {
+          "id": "tecnologia-teclados-mecanicos",
+          "name": "Teclados mecánicos",
+          "category": "tecnologia",
+          "subcategory": "Computadora y escritorio",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "tecnologia-mouse",
+          "name": "Mouse",
+          "category": "tecnologia",
+          "subcategory": "Computadora y escritorio",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "tecnologia-mousepads",
+          "name": "Mousepads",
+          "category": "tecnologia",
+          "subcategory": "Computadora y escritorio",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "tecnologia-accesorios-para-computadora",
+          "name": "Accesorios para computadora",
+          "category": "tecnologia",
+          "subcategory": "Computadora y escritorio",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "tecnologia-luces-led",
+          "name": "Luces LED",
+          "category": "tecnologia",
+          "subcategory": "Computadora y escritorio",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "tecnologia-soportes-para-laptop",
+          "name": "Soportes para laptop",
+          "category": "tecnologia",
+          "subcategory": "Computadora y escritorio",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "tecnologia-organizadores-de-cables",
+          "name": "Organizadores de cables",
+          "category": "tecnologia",
+          "subcategory": "Computadora y escritorio",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "tecnologia-accesorios-para-escritorio",
+          "name": "Accesorios para escritorio",
+          "category": "tecnologia",
+          "subcategory": "Computadora y escritorio",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "tecnologia-audifonos-inalambricos",
+          "name": "Audífonos inalámbricos",
+          "category": "tecnologia",
+          "subcategory": "Audio",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "tecnologia-audifonos-de-diadema",
+          "name": "Audífonos de diadema",
+          "category": "tecnologia",
+          "subcategory": "Audio",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "tecnologia-memorias-usb",
+          "name": "Memorias USB",
+          "category": "tecnologia",
+          "subcategory": "Accesorios portátiles",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "tecnologia-baterias-portatiles-power-banks",
+          "name": "Baterías portátiles (power banks)",
+          "category": "tecnologia",
+          "subcategory": "Accesorios portátiles",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "tecnologia-soportes-para-celular",
+          "name": "Soportes para celular",
+          "category": "tecnologia",
+          "subcategory": "Accesorios portátiles",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "tecnologia-gadgets-y-accesorios-tecnologicos-en-general",
+          "name": "Gadgets y accesorios tecnológicos en general",
+          "category": "tecnologia",
+          "subcategory": "Otros accesorios",
+          "image": "./img/placeholder.png"
+        }
+      ],
+      "note": "Preferentemente en colores pastel, aunque cualquier color está bien."
+    },
+    {
+      "id": "papeleria",
+      "name": "Papelería",
+      "icon": "✎",
+      "gifts": [
+        {
+          "id": "papeleria-marcadores-de-colores",
+          "name": "Marcadores de colores",
+          "category": "papeleria",
+          "subcategory": "Escritura y dibujo",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "papeleria-marcadores-a-base-de-alcohol",
+          "name": "Marcadores a base de alcohol",
+          "category": "papeleria",
+          "subcategory": "Escritura y dibujo",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "papeleria-plumones-de-punta-pincel",
+          "name": "Plumones de punta pincel",
+          "category": "papeleria",
+          "subcategory": "Escritura y dibujo",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "papeleria-resaltadores-pastel",
+          "name": "Resaltadores pastel",
+          "category": "papeleria",
+          "subcategory": "Escritura y dibujo",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "papeleria-plumas-de-gel",
+          "name": "Plumas de gel",
+          "category": "papeleria",
+          "subcategory": "Escritura y dibujo",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "papeleria-plumas-de-colores",
+          "name": "Plumas de colores",
+          "category": "papeleria",
+          "subcategory": "Escritura y dibujo",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "papeleria-material-para-dibujo",
+          "name": "Material para dibujo",
+          "category": "papeleria",
+          "subcategory": "Escritura y dibujo",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "papeleria-lapices-de-colores",
+          "name": "Lápices de colores",
+          "category": "papeleria",
+          "subcategory": "Escritura y dibujo",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "papeleria-libretas",
+          "name": "Libretas",
+          "category": "papeleria",
+          "subcategory": "Libretas y organización",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "papeleria-cuadernos",
+          "name": "Cuadernos",
+          "category": "papeleria",
+          "subcategory": "Libretas y organización",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "papeleria-agendas",
+          "name": "Agendas",
+          "category": "papeleria",
+          "subcategory": "Libretas y organización",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "papeleria-estuches-para-plumas",
+          "name": "Estuches para plumas",
+          "category": "papeleria",
+          "subcategory": "Libretas y organización",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "papeleria-separadores-de-libros",
+          "name": "Separadores de libros",
+          "category": "papeleria",
+          "subcategory": "Libretas y organización",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "papeleria-stickers",
+          "name": "Stickers",
+          "category": "papeleria",
+          "subcategory": "Decoración",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "papeleria-washi-tapes",
+          "name": "Washi tapes",
+          "category": "papeleria",
+          "subcategory": "Decoración",
+          "image": "./img/placeholder.png"
+        }
+      ]
+    },
+    {
+      "id": "merch",
+      "name": "Merch y coleccionables",
+      "icon": "☆",
+      "gifts": [
+        {
+          "id": "merch-peluches",
+          "name": "Peluches",
+          "category": "merch",
+          "subcategory": "Coleccionables",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "merch-pines",
+          "name": "Pines",
+          "category": "merch",
+          "subcategory": "Coleccionables",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "merch-figuras-coleccionables",
+          "name": "Figuras coleccionables",
+          "category": "merch",
+          "subcategory": "Coleccionables",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "merch-photocards",
+          "name": "Photocards",
+          "category": "merch",
+          "subcategory": "Coleccionables",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "merch-posteres",
+          "name": "Pósteres",
+          "category": "merch",
+          "subcategory": "Decoración",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "merch-stickers-de-mis-artistas-y-personajes-favoritos",
+          "name": "Stickers de mis artistas y personajes favoritos",
+          "category": "merch",
+          "subcategory": "Decoración",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "merch-articulos-decorativos",
+          "name": "Artículos decorativos",
+          "category": "merch",
+          "subcategory": "Decoración",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "merch-llaveros",
+          "name": "Llaveros",
+          "category": "merch",
+          "subcategory": "Accesorios y artículos de uso diario",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "merch-tazas",
+          "name": "Tazas",
+          "category": "merch",
+          "subcategory": "Accesorios y artículos de uso diario",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "merch-tote-bags-de-mis-artistas-y-personajes-favoritos",
+          "name": "Tote bags de mis artistas y personajes favoritos",
+          "category": "merch",
+          "subcategory": "Accesorios y artículos de uso diario",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "merch-bolsitas",
+          "name": "Bolsitas",
+          "category": "merch",
+          "subcategory": "Accesorios y artículos de uso diario",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "merch-accesorios",
+          "name": "Accesorios",
+          "category": "merch",
+          "subcategory": "Accesorios y artículos de uso diario",
+          "image": "./img/placeholder.png"
+        }
+      ],
+      "note": "Mis favoritos son BTS, BT21, Hatsune Miku, Sanrio, Cinnamoroll (especialmente) y Harry Potter.",
+      "keywords": [
+        "BTS",
+        "BT21",
+        "Hatsune Miku",
+        "Sanrio",
+        "Cinnamoroll",
+        "Harry Potter"
+      ]
+    },
+    {
+      "id": "ropa",
+      "name": "Ropa y accesorios (talla M)",
+      "icon": "♡",
+      "gifts": [
+        {
+          "id": "ropa-playeras",
+          "name": "Playeras",
+          "category": "ropa",
+          "subcategory": "Ropa (talla M)",
+          "image": "./img/placeholder.png",
+          "size": "M (mediana)"
+        },
+        {
+          "id": "ropa-sudaderas",
+          "name": "Sudaderas",
+          "category": "ropa",
+          "subcategory": "Ropa (talla M)",
+          "image": "./img/placeholder.png",
+          "size": "M (mediana)"
+        },
+        {
+          "id": "ropa-sueteres",
+          "name": "Suéteres",
+          "category": "ropa",
+          "subcategory": "Ropa (talla M)",
+          "image": "./img/placeholder.png",
+          "size": "M (mediana)"
+        },
+        {
+          "id": "ropa-pijamas",
+          "name": "Pijamas",
+          "category": "ropa",
+          "subcategory": "Ropa (talla M)",
+          "image": "./img/placeholder.png",
+          "size": "M (mediana)"
+        },
+        {
+          "id": "ropa-ropa-de-bts",
+          "name": "Ropa de BTS",
+          "category": "ropa",
+          "subcategory": "Ropa (talla M)",
+          "image": "./img/placeholder.png",
+          "size": "M (mediana)"
+        },
+        {
+          "id": "ropa-ropa-de-sanrio",
+          "name": "Ropa de Sanrio",
+          "category": "ropa",
+          "subcategory": "Ropa (talla M)",
+          "image": "./img/placeholder.png",
+          "size": "M (mediana)"
+        },
+        {
+          "id": "ropa-bolsas",
+          "name": "Bolsas",
+          "category": "ropa",
+          "subcategory": "Bolsas",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "ropa-tote-bags",
+          "name": "Tote bags",
+          "category": "ropa",
+          "subcategory": "Bolsas",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "ropa-collares",
+          "name": "Collares",
+          "category": "ropa",
+          "subcategory": "Joyería",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "ropa-pulseras",
+          "name": "Pulseras",
+          "category": "ropa",
+          "subcategory": "Joyería",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "ropa-aretes",
+          "name": "Aretes",
+          "category": "ropa",
+          "subcategory": "Joyería",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "ropa-anillos",
+          "name": "Anillos",
+          "category": "ropa",
+          "subcategory": "Joyería",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "ropa-monos",
+          "name": "Moños",
+          "category": "ropa",
+          "subcategory": "Otros accesorios",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "ropa-accesorios-para-el-cabello",
+          "name": "Accesorios para el cabello",
+          "category": "ropa",
+          "subcategory": "Otros accesorios",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "ropa-calcetines-bonitos",
+          "name": "Calcetines bonitos",
+          "category": "ropa",
+          "subcategory": "Otros accesorios",
+          "image": "./img/placeholder.png"
+        }
+      ],
+      "note": "Talla de ropa M (mediana)."
+    },
+    {
+      "id": "belleza",
+      "name": "Maquillaje y belleza",
+      "icon": "✿",
+      "gifts": [
+        {
+          "id": "belleza-paletas-de-sombras",
+          "name": "Paletas de sombras",
+          "category": "belleza",
+          "subcategory": "Maquillaje",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "belleza-tintas-labiales",
+          "name": "Tintas labiales",
+          "category": "belleza",
+          "subcategory": "Maquillaje",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "belleza-labiales",
+          "name": "Labiales",
+          "category": "belleza",
+          "subcategory": "Maquillaje",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "belleza-gloss",
+          "name": "Gloss",
+          "category": "belleza",
+          "subcategory": "Maquillaje",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "belleza-rubores",
+          "name": "Rubores",
+          "category": "belleza",
+          "subcategory": "Maquillaje",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "belleza-maquillaje-de-bt21-o-sanrio",
+          "name": "Maquillaje de BT21 o Sanrio",
+          "category": "belleza",
+          "subcategory": "Maquillaje",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "belleza-perfumes",
+          "name": "Perfumes",
+          "category": "belleza",
+          "subcategory": "Fragancias",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "belleza-brochas-de-maquillaje",
+          "name": "Brochas de maquillaje",
+          "category": "belleza",
+          "subcategory": "Herramientas y accesorios",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "belleza-productos-y-accesorios-de-belleza",
+          "name": "Productos y accesorios de belleza",
+          "category": "belleza",
+          "subcategory": "Herramientas y accesorios",
+          "image": "./img/placeholder.png"
+        }
+      ]
+    },
+    {
+      "id": "comida-y-snacks",
+      "name": "Comida y snacks",
+      "icon": "✿",
+      "note": "Me encantan los dulces con chile, los sabores ácidos y probar comida asiática. No me gustan los chocolates ni los dulces demasiado azucarados.",
+      "gifts": [
+        {
+          "id": "comida-lucas-muecas",
+          "name": "Lucas Muecas",
+          "category": "comida-y-snacks",
+          "subcategory": "Dulces con chile",
+          "image": "./img/comida/dulces-con-chile.png"
+        },
+        {
+          "id": "comida-lucas-gusano",
+          "name": "Lucas Gusano",
+          "category": "comida-y-snacks",
+          "subcategory": "Dulces con chile",
+          "image": "./img/comida/dulces-con-chile.png"
+        },
+        {
+          "id": "comida-lucas-salsagheti",
+          "name": "Lucas Salsagheti",
+          "category": "comida-y-snacks",
+          "subcategory": "Dulces con chile",
+          "image": "./img/comida/dulces-con-chile.png"
+        },
+        {
+          "id": "comida-rocaletas",
+          "name": "Rocaletas",
+          "category": "comida-y-snacks",
+          "subcategory": "Dulces con chile",
+          "image": "./img/comida/dulces-con-chile.png"
+        },
+        {
+          "id": "comida-pulparindos",
+          "name": "Pulparindos",
+          "category": "comida-y-snacks",
+          "subcategory": "Dulces con chile",
+          "image": "./img/comida/dulces-con-chile.png"
+        },
+        {
+          "id": "comida-pelon-pelo-rico",
+          "name": "Pelón Pelo Rico",
+          "category": "comida-y-snacks",
+          "subcategory": "Dulces con chile",
+          "image": "./img/comida/dulces-con-chile.png"
+        },
+        {
+          "id": "comida-gomitas-enchiladas",
+          "name": "Gomitas enchiladas",
+          "category": "comida-y-snacks",
+          "subcategory": "Dulces con chile",
+          "image": "./img/comida/dulces-con-chile.png"
+        },
+        {
+          "id": "comida-tamarindos-con-chile",
+          "name": "Tamarindos con chile",
+          "category": "comida-y-snacks",
+          "subcategory": "Dulces con chile",
+          "image": "./img/comida/dulces-con-chile.png"
+        },
+        {
+          "id": "comida-dulces-de-chamoy",
+          "name": "Dulces de chamoy",
+          "category": "comida-y-snacks",
+          "subcategory": "Dulces con chile",
+          "image": "./img/comida/dulces-con-chile.png"
+        },
+        {
+          "id": "comida-frutas-deshidratadas-con-chile",
+          "name": "Frutas deshidratadas con chile",
+          "category": "comida-y-snacks",
+          "subcategory": "Dulces con chile",
+          "image": "./img/comida/dulces-con-chile.png"
+        },
+        {
+          "id": "comida-miguelito",
+          "name": "Miguelito",
+          "category": "comida-y-snacks",
+          "subcategory": "Dulces con chile",
+          "image": "./img/comida/dulces-con-chile.png"
+        },
+        {
+          "id": "comida-cualquier-dulce-acidito-picosito-o-con-chamoy",
+          "name": "Cualquier dulce acidito, picosito o con chamoy",
+          "category": "comida-y-snacks",
+          "subcategory": "Dulces con chile",
+          "image": "./img/comida/dulces-con-chile.png"
+        },
+        {
+          "id": "comida-ramen-coreano-buldak-cualquier-sabor",
+          "name": "Ramen coreano Buldak (cualquier sabor)",
+          "category": "comida-y-snacks",
+          "subcategory": "Ramen y comida asiática",
+          "image": "./img/comida/ramen.png"
+        },
+        {
+          "id": "comida-ramen-shin-ramyun",
+          "name": "Ramen Shin Ramyun",
+          "category": "comida-y-snacks",
+          "subcategory": "Ramen y comida asiática",
+          "image": "./img/comida/ramen.png"
+        },
+        {
+          "id": "comida-ramen-jin-ramen",
+          "name": "Ramen Jin Ramen",
+          "category": "comida-y-snacks",
+          "subcategory": "Ramen y comida asiática",
+          "image": "./img/comida/ramen.png"
+        },
+        {
+          "id": "comida-ramen-japones",
+          "name": "Ramen japonés",
+          "category": "comida-y-snacks",
+          "subcategory": "Ramen y comida asiática",
+          "image": "./img/comida/ramen.png"
+        },
+        {
+          "id": "comida-fideos-instantaneos-asiaticos",
+          "name": "Fideos instantáneos asiáticos",
+          "category": "comida-y-snacks",
+          "subcategory": "Ramen y comida asiática",
+          "image": "./img/comida/ramen.png"
+        },
+        {
+          "id": "comida-tteokbokki",
+          "name": "Tteokbokki",
+          "category": "comida-y-snacks",
+          "subcategory": "Ramen y comida asiática",
+          "image": "./img/comida/ramen.png"
+        },
+        {
+          "id": "comida-jajangmyeon",
+          "name": "Jajangmyeon",
+          "category": "comida-y-snacks",
+          "subcategory": "Ramen y comida asiática",
+          "image": "./img/comida/ramen.png"
+        },
+        {
+          "id": "comida-sopas-instantaneas-asiaticas",
+          "name": "Sopas instantáneas asiáticas",
+          "category": "comida-y-snacks",
+          "subcategory": "Ramen y comida asiática",
+          "image": "./img/comida/ramen.png"
+        },
+        {
+          "id": "comida-algas-tostadas",
+          "name": "Algas tostadas",
+          "category": "comida-y-snacks",
+          "subcategory": "Ramen y comida asiática",
+          "image": "./img/comida/ramen.png"
+        },
+        {
+          "id": "comida-papas-fritas-de-sabores-asiaticos",
+          "name": "Papas fritas de sabores asiáticos",
+          "category": "comida-y-snacks",
+          "subcategory": "Snacks y frituras asiáticas",
+          "image": "./img/comida/snacks.png"
+        },
+        {
+          "id": "comida-galletas-de-arroz",
+          "name": "Galletas de arroz",
+          "category": "comida-y-snacks",
+          "subcategory": "Snacks y frituras asiáticas",
+          "image": "./img/comida/snacks.png"
+        },
+        {
+          "id": "comida-frituras-coreanas-y-japonesas",
+          "name": "Frituras coreanas y japonesas",
+          "category": "comida-y-snacks",
+          "subcategory": "Snacks y frituras asiáticas",
+          "image": "./img/comida/snacks.png"
+        },
+        {
+          "id": "comida-snacks-de-sabores-picantes",
+          "name": "Snacks de sabores picantes",
+          "category": "comida-y-snacks",
+          "subcategory": "Snacks y frituras asiáticas",
+          "image": "./img/comida/snacks.png"
+        },
+        {
+          "id": "comida-snacks-de-sabores-curiosos-o-diferentes",
+          "name": "Snacks de sabores curiosos o diferentes",
+          "category": "comida-y-snacks",
+          "subcategory": "Snacks y frituras asiáticas",
+          "image": "./img/comida/snacks.png"
+        },
+        {
+          "id": "comida-mochis",
+          "name": "Mochis",
+          "category": "comida-y-snacks",
+          "subcategory": "Snacks y frituras asiáticas",
+          "image": "./img/comida/snacks.png"
+        },
+        {
+          "id": "comida-gomitas-japonesas-o-coreanas",
+          "name": "Gomitas japonesas o coreanas",
+          "category": "comida-y-snacks",
+          "subcategory": "Snacks y frituras asiáticas",
+          "image": "./img/comida/snacks.png"
+        },
+        {
+          "id": "comida-dulces-asiaticos-para-probar-preferentemente-frutales-o-acidos",
+          "name": "Dulces asiáticos para probar, preferentemente frutales o ácidos",
+          "category": "comida-y-snacks",
+          "subcategory": "Snacks y frituras asiáticas",
+          "image": "./img/comida/snacks.png"
+        },
+        {
+          "id": "comida-ramune-cualquier-sabor",
+          "name": "Ramune (cualquier sabor)",
+          "category": "comida-y-snacks",
+          "subcategory": "Bebidas asiáticas",
+          "image": "./img/comida/bebidas.png"
+        },
+        {
+          "id": "comida-milkis",
+          "name": "Milkis",
+          "category": "comida-y-snacks",
+          "subcategory": "Bebidas asiáticas",
+          "image": "./img/comida/bebidas.png"
+        },
+        {
+          "id": "comida-bebidas-coreanas-de-frutas",
+          "name": "Bebidas coreanas de frutas",
+          "category": "comida-y-snacks",
+          "subcategory": "Bebidas asiáticas",
+          "image": "./img/comida/bebidas.png"
+        },
+        {
+          "id": "comida-bebidas-de-lichi",
+          "name": "Bebidas de lichi",
+          "category": "comida-y-snacks",
+          "subcategory": "Bebidas asiáticas",
+          "image": "./img/comida/bebidas.png"
+        },
+        {
+          "id": "comida-bebidas-de-uva",
+          "name": "Bebidas de uva",
+          "category": "comida-y-snacks",
+          "subcategory": "Bebidas asiáticas",
+          "image": "./img/comida/bebidas.png"
+        },
+        {
+          "id": "comida-bebidas-de-durazno",
+          "name": "Bebidas de durazno",
+          "category": "comida-y-snacks",
+          "subcategory": "Bebidas asiáticas",
+          "image": "./img/comida/bebidas.png"
+        },
+        {
+          "id": "comida-bubble-tea",
+          "name": "Bubble tea",
+          "category": "comida-y-snacks",
+          "subcategory": "Bebidas asiáticas",
+          "image": "./img/comida/bebidas.png"
+        },
+        {
+          "id": "comida-te-de-jazmin",
+          "name": "Té de jazmín",
+          "category": "comida-y-snacks",
+          "subcategory": "Bebidas asiáticas",
+          "image": "./img/comida/bebidas.png"
+        },
+        {
+          "id": "comida-bebidas-japonesas-y-coreanas-en-general",
+          "name": "Bebidas japonesas y coreanas en general",
+          "category": "comida-y-snacks",
+          "subcategory": "Bebidas asiáticas",
+          "image": "./img/comida/bebidas.png"
+        },
+        {
+          "id": "comida-cajitas-de-snacks-asiaticos",
+          "name": "Cajitas de snacks asiáticos",
+          "category": "comida-y-snacks",
+          "subcategory": "Regalos especiales de comida",
+          "image": "./img/comida/cajas.png"
+        },
+        {
+          "id": "comida-canastas-de-dulces-enchilados",
+          "name": "Canastas de dulces enchilados",
+          "category": "comida-y-snacks",
+          "subcategory": "Regalos especiales de comida",
+          "image": "./img/comida/cajas.png"
+        },
+        {
+          "id": "comida-paquetes-de-ramen-de-diferentes-sabores",
+          "name": "Paquetes de ramen de diferentes sabores",
+          "category": "comida-y-snacks",
+          "subcategory": "Regalos especiales de comida",
+          "image": "./img/comida/cajas.png"
+        },
+        {
+          "id": "comida-kits-de-comida-coreana-o-japonesa",
+          "name": "Kits de comida coreana o japonesa",
+          "category": "comida-y-snacks",
+          "subcategory": "Regalos especiales de comida",
+          "image": "./img/comida/cajas.png"
+        },
+        {
+          "id": "comida-cajas-sorpresa-de-productos-asiaticos",
+          "name": "Cajas sorpresa de productos asiáticos",
+          "category": "comida-y-snacks",
+          "subcategory": "Regalos especiales de comida",
+          "image": "./img/comida/cajas.png"
+        }
+      ]
+    },
+    {
+      "id": "otros",
+      "name": "Otros regalos",
+      "icon": "♥",
+      "gifts": [
+        {
+          "id": "otros-cartas-escritas-a-mano",
+          "name": "Cartas escritas a mano",
+          "category": "otros",
+          "subcategory": "Detalles y manualidades",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "otros-regalos-personalizados",
+          "name": "Regalos personalizados",
+          "category": "otros",
+          "subcategory": "Detalles y manualidades",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "otros-manualidades",
+          "name": "Manualidades",
+          "category": "otros",
+          "subcategory": "Detalles y manualidades",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "otros-cualquier-detalle-que-te-haya-hecho-pensar-en-mi",
+          "name": "Cualquier detalle que te haya hecho pensar en mí",
+          "category": "otros",
+          "subcategory": "Detalles y manualidades",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "otros-tarjetas-de-regalo",
+          "name": "Tarjetas de regalo",
+          "category": "otros",
+          "subcategory": "Tarjetas y sobres",
+          "image": "./img/placeholder.png"
+        },
+        {
+          "id": "otros-sobres-con-dinero",
+          "name": "Sobres con dinero",
+          "category": "otros",
+          "subcategory": "Tarjetas y sobres",
+          "image": "./img/placeholder.png"
+        }
+      ]
+    }
   ]
 }

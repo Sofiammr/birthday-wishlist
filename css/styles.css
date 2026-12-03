@@ -132,6 +132,9 @@ h1 em { display: block; color: #80527f; font-style: normal; }
 .category-icon { display: grid; place-items: center; flex: 0 0 1.9rem; height: 1.9rem; border-radius: .65rem; color: #814669; background: #fae9f4; }
 .category:nth-child(even) .category-icon { color: #526487; background: var(--sky); }
 .category-body { padding: .25rem .9rem 1rem; }
+.category-note { color: var(--muted); margin-bottom: .75rem; }
+.subcategory-nav { margin-bottom: 1rem; }
+.gift-group h3 { scroll-margin-top: 1rem; }
 .catalog-status, .empty-category { color: var(--muted); }
 .empty-category { margin-bottom: 0; }
 .gift-group + .gift-group { margin-top: 1.25rem; }

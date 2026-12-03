@@ -18,16 +18,19 @@ Agrega cada regalo al arreglo `gifts` de su categoría en `data/gifts.json`. Por
 
 ```json
 {
+  "id": "libros-titulo-del-libro",
   "name": "Título del libro",
+  "category": "libros",
+  "subcategory": "Fantasía · Nombre de la saga",
+  "author": "Nombre de la autora",
   "description": "Edición en español de tapa blanda.",
-  "group": "Fantasía · Nombre de la saga",
-  "image": "./img/portada.jpg",
-  "imageAlt": "Portada de la edición en español",
-  "url": "https://example.com/libro"
+  "image": "./img/placeholder.png"
 }
 ```
 
-`name` y `description` dan contenido a la tarjeta. `group`, `image`, `imageAlt` y `url` son opcionales. Usa el mismo `group` para reunir libros del mismo género o saga. Las rutas de imágenes locales parten de la raíz del sitio. Los enlaces de tienda deben ser URLs HTTP o HTTPS.
+Usa un `id` único y el mismo valor de `category` que el identificador de la categoría que contiene el regalo. Usa el mismo `subcategory` para reunir libros del mismo género o saga. Agrega una entrada por versión cuando quieras distinguir ediciones de un mismo álbum.
+
+Incluye `author`, `artist`, `version`, `size` y `description` cuando correspondan. Usa `imageAlt` para identificar portadas y `./img/placeholder.png` mientras no tengas una imagen específica. Las rutas de imágenes son relativas a la raíz del proyecto. El campo opcional `url` acepta el enlace HTTP o HTTPS de una tienda.
 
 ## Vista local y GitHub Pages
 
