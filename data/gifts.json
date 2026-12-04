@@ -30,9 +30,10 @@
           "name": "The Most Beautiful Moment in Life: Young Forever",
           "category": "bts-grupales",
           "subcategory": "Cualquier versión",
-          "image": "./img/placeholder.png",
+          "image": "./img/portadas/bts-grupales-the-most-beautiful-moment-in-life-young-forever.webp",
           "artist": "BTS",
-          "version": "Cualquier versión"
+          "version": "Cualquier versión",
+          "imageAlt": "Imagen de The Most Beautiful Moment in Life: Young Forever"
         },
         {
           "id": "bts-grupales-love-yourself-her-cualquier-version",
@@ -97,108 +98,120 @@
           "name": "Love Yourself: Answer",
           "category": "bts-versiones",
           "subcategory": "Love Yourself: Answer",
-          "image": "./img/placeholder.png",
+          "image": "./img/portadas/bts-love-yourself-answer.webp",
           "artist": "BTS",
-          "version": "Versión E"
+          "version": "Versión E",
+          "imageAlt": "Portada de referencia de Love Yourself: Answer, de BTS"
         },
         {
           "id": "bts-versiones-love-yourself-answer-version-l",
           "name": "Love Yourself: Answer",
           "category": "bts-versiones",
           "subcategory": "Love Yourself: Answer",
-          "image": "./img/placeholder.png",
+          "image": "./img/portadas/bts-love-yourself-answer.webp",
           "artist": "BTS",
-          "version": "Versión L"
+          "version": "Versión L",
+          "imageAlt": "Portada de referencia de Love Yourself: Answer, de BTS"
         },
         {
           "id": "bts-versiones-love-yourself-answer-version-f",
           "name": "Love Yourself: Answer",
           "category": "bts-versiones",
           "subcategory": "Love Yourself: Answer",
-          "image": "./img/placeholder.png",
+          "image": "./img/portadas/bts-love-yourself-answer.webp",
           "artist": "BTS",
-          "version": "Versión F"
+          "version": "Versión F",
+          "imageAlt": "Portada de referencia de Love Yourself: Answer, de BTS"
         },
         {
           "id": "bts-versiones-butter-cream-version",
           "name": "Butter",
           "category": "bts-versiones",
           "subcategory": "Butter",
-          "image": "./img/placeholder.png",
+          "image": "./img/portadas/bts-butter.webp",
           "artist": "BTS",
-          "version": "Cream Version"
+          "version": "Cream Version",
+          "imageAlt": "Imagen de Butter (Cream Version)"
         },
         {
           "id": "bts-versiones-the-most-beautiful-moment-in-life-pt-2-blue-version",
           "name": "The Most Beautiful Moment in Life, Pt. 2",
           "category": "bts-versiones",
           "subcategory": "The Most Beautiful Moment in Life, Pt. 2",
-          "image": "./img/placeholder.png",
+          "image": "./img/portadas/bts-the-most-beautiful-moment-in-life-pt-2.webp",
           "artist": "BTS",
-          "version": "Blue Version"
+          "version": "Blue Version",
+          "imageAlt": "Imagen de The Most Beautiful Moment in Life, Pt. 2 (Blue Version)"
         },
         {
           "id": "bts-versiones-you-never-walk-alone-right-version",
           "name": "You Never Walk Alone",
           "category": "bts-versiones",
           "subcategory": "You Never Walk Alone",
-          "image": "./img/placeholder.png",
+          "image": "./img/portadas/bts-you-never-walk-alone.webp",
           "artist": "BTS",
-          "version": "Right Version"
+          "version": "Right Version",
+          "imageAlt": "Imagen de You Never Walk Alone (Right Version)"
         },
         {
           "id": "bts-versiones-map-of-the-soul-7-version-01",
           "name": "Map of the Soul: 7",
           "category": "bts-versiones",
           "subcategory": "Map of the Soul: 7",
-          "image": "./img/placeholder.png",
+          "image": "./img/portadas/bts-map-of-the-soul-7-ver-01.webp",
           "artist": "BTS",
-          "version": "Versión 01"
+          "version": "Versión 01",
+          "imageAlt": "Imagen de Map of the Soul: 7 (Versión 01)"
         },
         {
           "id": "bts-versiones-map-of-the-soul-7-version-02",
           "name": "Map of the Soul: 7",
           "category": "bts-versiones",
           "subcategory": "Map of the Soul: 7",
-          "image": "./img/placeholder.png",
+          "image": "./img/portadas/bts-map-of-the-soul-7-ver-02.webp",
           "artist": "BTS",
-          "version": "Versión 02"
+          "version": "Versión 02",
+          "imageAlt": "Imagen de Map of the Soul: 7 (Versión 02)"
         },
         {
           "id": "bts-versiones-map-of-the-soul-7-version-04",
           "name": "Map of the Soul: 7",
           "category": "bts-versiones",
           "subcategory": "Map of the Soul: 7",
-          "image": "./img/placeholder.png",
+          "image": "./img/portadas/bts-map-of-the-soul-7-ver-04.webp",
           "artist": "BTS",
-          "version": "Versión 04"
+          "version": "Versión 04",
+          "imageAlt": "Imagen de Map of the Soul: 7 (Versión 04)"
         },
         {
           "id": "bts-versiones-wings-version-w",
           "name": "Wings",
           "category": "bts-versiones",
           "subcategory": "Wings",
-          "image": "./img/placeholder.png",
+          "image": "./img/portadas/bts-wings.webp",
           "artist": "BTS",
-          "version": "Versión W"
+          "version": "Versión W",
+          "imageAlt": "Comparativa de las ediciones W, I, N y G de Wings"
         },
         {
           "id": "bts-versiones-wings-version-i",
           "name": "Wings",
           "category": "bts-versiones",
           "subcategory": "Wings",
-          "image": "./img/placeholder.png",
+          "image": "./img/portadas/bts-wings.webp",
           "artist": "BTS",
-          "version": "Versión I"
+          "version": "Versión I",
+          "imageAlt": "Comparativa de las ediciones W, I, N y G de Wings"
         },
         {
           "id": "bts-versiones-wings-version-n",
           "name": "Wings",
           "category": "bts-versiones",
           "subcategory": "Wings",
-          "image": "./img/placeholder.png",
+          "image": "./img/portadas/bts-wings.webp",
           "artist": "BTS",
-          "version": "Versión N"
+          "version": "Versión N",
+          "imageAlt": "Comparativa de las ediciones W, I, N y G de Wings"
         }
       ],
       "note": "Preferentemente originales y en formato físico."
@@ -213,16 +226,18 @@
           "name": "Indigo",
           "category": "bts-individuales",
           "subcategory": "RM",
-          "image": "./img/placeholder.png",
-          "artist": "RM"
+          "image": "./img/portadas/bts-individuales-indigo.webp",
+          "artist": "RM",
+          "imageAlt": "Imagen de Indigo"
         },
         {
           "id": "bts-individuales-right-place-wrong-person",
           "name": "Right Place, Wrong Person",
           "category": "bts-individuales",
           "subcategory": "RM",
-          "image": "./img/placeholder.png",
-          "artist": "RM"
+          "image": "./img/portadas/bts-individuales-right-place-wrong-person.webp",
+          "artist": "RM",
+          "imageAlt": "Imagen de Right Place, Wrong Person"
         },
         {
           "id": "bts-individuales-the-astronaut",
@@ -256,16 +271,18 @@
           "name": "D-DAY",
           "category": "bts-individuales",
           "subcategory": "SUGA / Agust D",
-          "image": "./img/placeholder.png",
-          "artist": "SUGA / Agust D"
+          "image": "./img/portadas/bts-individuales-dday-seleccion.webp",
+          "artist": "SUGA / Agust D",
+          "imageAlt": "Imagen de D-DAY"
         },
         {
           "id": "bts-individuales-jack-in-the-box",
           "name": "Jack in the Box",
           "category": "bts-individuales",
           "subcategory": "j-hope",
-          "image": "./img/placeholder.png",
-          "artist": "j-hope"
+          "image": "./img/portadas/bts-individuales-jack-in-the-box.webp",
+          "artist": "j-hope",
+          "imageAlt": "Imagen de Jack in the Box"
         },
         {
           "id": "bts-individuales-hope-on-the-street-vol-1",
@@ -281,8 +298,9 @@
           "name": "FACE",
           "category": "bts-individuales",
           "subcategory": "Jimin",
-          "image": "./img/placeholder.png",
-          "artist": "Jimin"
+          "image": "./img/portadas/bts-individuales-face.webp",
+          "artist": "Jimin",
+          "imageAlt": "Imagen de FACE"
         },
         {
           "id": "bts-individuales-layover",
@@ -298,17 +316,19 @@
           "name": "MUSE",
           "category": "bts-individuales",
           "subcategory": "Jimin",
-          "image": "./img/placeholder.png",
+          "image": "./img/portadas/bts-individuales-muse.webp",
           "artist": "Jimin",
-          "version": "Bloom Version (azul)"
+          "version": "Bloom Version (azul)",
+          "imageAlt": "Imagen de MUSE (Bloom Version (azul))"
         },
         {
           "id": "bts-individuales-golden",
           "name": "GOLDEN",
           "category": "bts-individuales",
           "subcategory": "Jungkook",
-          "image": "./img/placeholder.png",
-          "artist": "Jungkook"
+          "image": "./img/portadas/bts-individuales-golden.webp",
+          "artist": "Jungkook",
+          "imageAlt": "Imagen de GOLDEN"
         }
       ],
       "note": "Preferentemente originales y en formato físico."
@@ -323,50 +343,54 @@
           "name": "El retrato de Dorian Gray",
           "category": "libros",
           "subcategory": "Literatura clásica y gótica",
-          "image": "./img/placeholder.png",
-          "author": "Oscar Wilde"
+          "image": "./img/libros/el-retato-de-dorian-gray.webp",
+          "author": "Oscar Wilde",
+          "imageAlt": "Portada de El retrato de Dorian Gray (Oscar Wilde)"
         },
         {
           "id": "libros-de-profundis",
           "name": "De profundis",
           "category": "libros",
           "subcategory": "Literatura clásica y gótica",
-          "image": "./img/placeholder.png",
-          "author": "Oscar Wilde"
+          "image": "./img/libros/de-profindis.webp",
+          "author": "Oscar Wilde",
+          "imageAlt": "Portada de De profundis (Oscar Wilde)"
         },
         {
           "id": "libros-frankenstein",
           "name": "Frankenstein",
           "category": "libros",
           "subcategory": "Literatura clásica y gótica",
-          "image": "./img/portadas/libros-frankenstein.jpg",
+          "image": "./img/libros/frankenstein.webp",
           "author": "Mary Shelley",
-          "imageAlt": "Portada de Frankenstein"
+          "imageAlt": "Portada de Frankenstein (Mary Shelley)"
         },
         {
           "id": "libros-dracula",
           "name": "Drácula",
           "category": "libros",
           "subcategory": "Literatura clásica y gótica",
-          "image": "./img/placeholder.png",
-          "author": "Bram Stoker"
+          "image": "./img/libros/dracula.webp",
+          "author": "Bram Stoker",
+          "imageAlt": "Portada de Drácula (Bram Stoker)"
         },
         {
           "id": "libros-carmilla",
           "name": "Carmilla",
           "category": "libros",
           "subcategory": "Literatura clásica y gótica",
-          "image": "./img/portadas/libros-carmilla.jpg",
+          "image": "./img/libros/carmilla.webp",
           "author": "Sheridan Le Fanu",
-          "imageAlt": "Portada de Carmilla"
+          "imageAlt": "Portada de Carmilla (Sheridan Le Fanu)"
         },
         {
           "id": "libros-cumbres-borrascosas",
           "name": "Cumbres borrascosas",
           "category": "libros",
           "subcategory": "Literatura clásica y gótica",
-          "image": "./img/placeholder.png",
-          "author": "Emily Brontë"
+          "image": "./img/libros/cumbres-borrascosas.webp",
+          "author": "Emily Brontë",
+          "imageAlt": "Portada de Cumbres borrascosas (Emily Brontë)"
         },
         {
           "id": "libros-el-extrano-caso-del-dr-jekyll-y-mr-hyde",
@@ -391,8 +415,9 @@
           "name": "Entrevista con el vampiro",
           "category": "libros",
           "subcategory": "Literatura clásica y gótica",
-          "image": "./img/placeholder.png",
-          "author": "Anne Rice"
+          "image": "./img/libros/entrevista-con-el-vampiro.webp",
+          "author": "Anne Rice",
+          "imageAlt": "Portada de Entrevista con el vampiro (Anne Rice)"
         },
         {
           "id": "libros-narraciones-extraordinarias",
@@ -408,8 +433,9 @@
           "name": "Cuentos completos",
           "category": "libros",
           "subcategory": "Edgar Allan Poe",
-          "image": "./img/placeholder.png",
-          "author": "Edgar Allan Poe"
+          "image": "./img/libros/cuentos-completos.webp",
+          "author": "Edgar Allan Poe",
+          "imageAlt": "Portada de Cuentos completos (Edgar Allan Poe)"
         },
         {
           "id": "libros-el-cuervo-y-otros-poemas",
@@ -425,40 +451,45 @@
           "name": "Cualquier recopilación de sus cuentos o poemas",
           "category": "libros",
           "subcategory": "Edgar Allan Poe",
-          "image": "./img/placeholder.png",
-          "author": "Edgar Allan Poe"
+          "image": "./img/libros/cuentos-y-poemas.webp",
+          "author": "Edgar Allan Poe",
+          "imageAlt": "Portada de Cualquier recopilación de sus cuentos o poemas (Edgar Allan Poe)"
         },
         {
           "id": "libros-la-metamorfosis",
           "name": "La metamorfosis",
           "category": "libros",
           "subcategory": "Literatura psicológica y existencialista",
-          "image": "./img/placeholder.png",
-          "author": "Franz Kafka"
+          "image": "./img/libros/metamorfosis.webp",
+          "author": "Franz Kafka",
+          "imageAlt": "Portada de La metamorfosis (Franz Kafka)"
         },
         {
           "id": "libros-noches-blancas",
           "name": "Noches blancas",
           "category": "libros",
           "subcategory": "Literatura psicológica y existencialista",
-          "image": "./img/placeholder.png",
-          "author": "Fiódor Dostoyevski"
+          "image": "./img/libros/noches-blancas.webp",
+          "author": "Fiódor Dostoyevski",
+          "imageAlt": "Portada de Noches blancas (Fiódor Dostoyevski)"
         },
         {
           "id": "libros-indigno-de-ser-humano",
           "name": "Indigno de ser humano",
           "category": "libros",
           "subcategory": "Literatura psicológica y existencialista",
-          "image": "./img/placeholder.png",
-          "author": "Osamu Dazai"
+          "image": "./img/libros/indigno-de-ser-humano.webp",
+          "author": "Osamu Dazai",
+          "imageAlt": "Portada de Indigno de ser humano (Osamu Dazai)"
         },
         {
           "id": "libros-la-campana-de-cristal",
           "name": "La campana de cristal",
           "category": "libros",
           "subcategory": "Literatura psicológica y existencialista",
-          "image": "./img/placeholder.png",
-          "author": "Sylvia Plath"
+          "image": "./img/libros/la-campana-de-cristal.webp",
+          "author": "Sylvia Plath",
+          "imageAlt": "Portada de La campana de cristal (Sylvia Plath)"
         },
         {
           "id": "libros-demian",
@@ -474,128 +505,143 @@
           "name": "La biblioteca de la medianoche",
           "category": "libros",
           "subcategory": "Literatura contemporánea",
-          "image": "./img/placeholder.png",
-          "author": "Matt Haig"
+          "image": "./img/libros/la-biblioteca-de-la-media-noche.webp",
+          "author": "Matt Haig",
+          "imageAlt": "Portada de La biblioteca de la medianoche (Matt Haig)"
         },
         {
           "id": "libros-antes-de-que-se-enfrie-el-cafe",
           "name": "Antes de que se enfríe el café",
           "category": "libros",
           "subcategory": "Literatura contemporánea",
-          "image": "./img/placeholder.png",
-          "author": "Toshikazu Kawaguchi"
+          "image": "./img/libros/antes-de-que-se-enfrie-el-cafe.webp",
+          "author": "Toshikazu Kawaguchi",
+          "imageAlt": "Portada de Antes de que se enfríe el café (Toshikazu Kawaguchi)"
         },
         {
           "id": "libros-harry-potter-y-la-piedra-filosofal",
           "name": "Harry Potter y la piedra filosofal",
           "category": "libros",
           "subcategory": "Saga Harry Potter",
-          "image": "./img/placeholder.png",
+          "image": "./img/libros/hp-piedra-filosofal.webp",
           "author": "J. K. Rowling",
-          "description": "Libro 1 de la saga."
+          "description": "Libro 1 de la saga.",
+          "imageAlt": "Portada de Harry Potter y la piedra filosofal (J. K. Rowling)"
         },
         {
           "id": "libros-harry-potter-y-la-camara-secreta",
           "name": "Harry Potter y la cámara secreta",
           "category": "libros",
           "subcategory": "Saga Harry Potter",
-          "image": "./img/placeholder.png",
+          "image": "./img/libros/hp-la-camara-secreta.webp",
           "author": "J. K. Rowling",
-          "description": "Libro 2 de la saga."
+          "description": "Libro 2 de la saga.",
+          "imageAlt": "Portada de Harry Potter y la cámara secreta (J. K. Rowling)"
         },
         {
           "id": "libros-harry-potter-y-el-misterio-del-principe",
           "name": "Harry Potter y el misterio del príncipe",
           "category": "libros",
           "subcategory": "Saga Harry Potter",
-          "image": "./img/placeholder.png",
+          "image": "./img/libros/hp-y-el-misterio-del-principe.webp",
           "author": "J. K. Rowling",
-          "description": "Libro 6 de la saga."
+          "description": "Libro 6 de la saga.",
+          "imageAlt": "Portada de Harry Potter y el misterio del príncipe (J. K. Rowling)"
         },
         {
           "id": "libros-harry-potter-y-las-reliquias-de-la-muerte",
           "name": "Harry Potter y las reliquias de la Muerte",
           "category": "libros",
           "subcategory": "Saga Harry Potter",
-          "image": "./img/placeholder.png",
+          "image": "./img/libros/hp-y-las-reliquias-de-la-muerte.webp",
           "author": "J. K. Rowling",
-          "description": "Libro 7 de la saga."
+          "description": "Libro 7 de la saga.",
+          "imageAlt": "Portada de Harry Potter y las reliquias de la Muerte (J. K. Rowling)"
         },
         {
           "id": "libros-animales-fantasticos-y-donde-encontrarlos-libro-de-criaturas-magicas",
           "name": "Animales fantásticos y dónde encontrarlos",
           "category": "libros",
           "subcategory": "Animales fantásticos",
-          "image": "./img/placeholder.png",
+          "image": "./img/libros/af-libro-de-criaturas-magicas.webp",
           "author": "J. K. Rowling",
-          "version": "Libro de criaturas mágicas"
+          "version": "Libro de criaturas mágicas",
+          "imageAlt": "Portada de Animales fantásticos y dónde encontrarlos (J. K. Rowling) — Libro de criaturas mágicas"
         },
         {
           "id": "libros-animales-fantasticos-y-donde-encontrarlos-guion-original",
           "name": "Animales fantásticos y dónde encontrarlos",
           "category": "libros",
           "subcategory": "Animales fantásticos",
-          "image": "./img/placeholder.png",
+          "image": "./img/libros/af-guion-original.webp",
           "author": "J. K. Rowling",
-          "version": "Guion original"
+          "version": "Guion original",
+          "imageAlt": "Portada de Animales fantásticos y dónde encontrarlos (J. K. Rowling) — Guion original"
         },
         {
           "id": "libros-animales-fantasticos-los-crimenes-de-grindelwald-guion-original",
           "name": "Animales fantásticos: Los crímenes de Grindelwald",
           "category": "libros",
           "subcategory": "Animales fantásticos",
-          "image": "./img/placeholder.png",
+          "image": "./img/libros/af-crimenes-de-grindelwald.webp",
           "author": "J. K. Rowling",
-          "version": "Guion original"
+          "version": "Guion original",
+          "imageAlt": "Portada de Animales fantásticos: Los crímenes de Grindelwald (J. K. Rowling) — Guion original"
         },
         {
           "id": "libros-animales-fantasticos-los-secretos-de-dumbledore-guion",
           "name": "Animales fantásticos: Los secretos de Dumbledore",
           "category": "libros",
           "subcategory": "Animales fantásticos",
-          "image": "./img/placeholder.png",
+          "image": "./img/libros/af-los-secretos-de-dumbledore.webp",
           "author": "J. K. Rowling y Steve Kloves",
-          "version": "Guion"
+          "version": "Guion",
+          "imageAlt": "Portada de Animales fantásticos: Los secretos de Dumbledore (J. K. Rowling y Steve Kloves) — Guion"
         },
         {
           "id": "libros-los-juegos-del-hambre",
           "name": "Los juegos del hambre",
           "category": "libros",
           "subcategory": "Saga Los juegos del hambre",
-          "image": "./img/placeholder.png",
-          "author": "Suzanne Collins"
+          "image": "./img/libros/los-juegos-del-hambre.webp",
+          "author": "Suzanne Collins",
+          "imageAlt": "Portada de Los juegos del hambre (Suzanne Collins)"
         },
         {
           "id": "libros-en-llamas",
           "name": "En llamas",
           "category": "libros",
           "subcategory": "Saga Los juegos del hambre",
-          "image": "./img/placeholder.png",
-          "author": "Suzanne Collins"
+          "image": "./img/libros/en-llamas.webp",
+          "author": "Suzanne Collins",
+          "imageAlt": "Portada de En llamas (Suzanne Collins)"
         },
         {
           "id": "libros-sinsajo",
           "name": "Sinsajo",
           "category": "libros",
           "subcategory": "Saga Los juegos del hambre",
-          "image": "./img/placeholder.png",
-          "author": "Suzanne Collins"
+          "image": "./img/libros/sinsajo.webp",
+          "author": "Suzanne Collins",
+          "imageAlt": "Portada de Sinsajo (Suzanne Collins)"
         },
         {
           "id": "libros-balada-de-pajaros-cantores-y-serpientes",
           "name": "Balada de pájaros cantores y serpientes",
           "category": "libros",
           "subcategory": "Saga Los juegos del hambre",
-          "image": "./img/placeholder.png",
-          "author": "Suzanne Collins"
+          "image": "./img/libros/balada-de-pajaros-cantores-y-serpientes.webp",
+          "author": "Suzanne Collins",
+          "imageAlt": "Portada de Balada de pájaros cantores y serpientes (Suzanne Collins)"
         },
         {
           "id": "libros-amanecer-en-la-cosecha",
           "name": "Amanecer en la cosecha",
           "category": "libros",
           "subcategory": "Saga Los juegos del hambre",
-          "image": "./img/placeholder.png",
-          "author": "Suzanne Collins"
+          "image": "./img/libros/amanecer-en-la-cosecha.webp",
+          "author": "Suzanne Collins",
+          "imageAlt": "Portada de Amanecer en la cosecha (Suzanne Collins)"
         }
       ],
       "note": "Cualquier edición, preferentemente en español. Los libros de una saga pueden ser de ediciones distintas."
@@ -610,21 +656,24 @@
           "name": "Teclados mecánicos",
           "category": "tecnologia",
           "subcategory": "Computadora y escritorio",
-          "image": "./img/placeholder.png"
+          "image": "./img/tecnologia/teclado-seleccion.webp",
+          "imageAlt": "Teclados mecánicos"
         },
         {
           "id": "tecnologia-mouse",
           "name": "Mouse",
           "category": "tecnologia",
           "subcategory": "Computadora y escritorio",
-          "image": "./img/placeholder.png"
+          "image": "./img/tecnologia/mouse.webp",
+          "imageAlt": "Mouse"
         },
         {
           "id": "tecnologia-mousepads",
           "name": "Mousepads",
           "category": "tecnologia",
           "subcategory": "Computadora y escritorio",
-          "image": "./img/placeholder.png"
+          "image": "./img/tecnologia/mousepad.webp",
+          "imageAlt": "Mousepads"
         },
         {
           "id": "tecnologia-accesorios-para-computadora",
@@ -638,42 +687,48 @@
           "name": "Luces LED",
           "category": "tecnologia",
           "subcategory": "Computadora y escritorio",
-          "image": "./img/placeholder.png"
+          "image": "./img/tecnologia/luces-led.webp",
+          "imageAlt": "Luces LED"
         },
         {
           "id": "tecnologia-soportes-para-laptop",
           "name": "Soportes para laptop",
           "category": "tecnologia",
           "subcategory": "Computadora y escritorio",
-          "image": "./img/placeholder.png"
+          "image": "./img/tecnologia/soporte-para-laptop.webp",
+          "imageAlt": "Soportes para laptop"
         },
         {
           "id": "tecnologia-organizadores-de-cables",
           "name": "Organizadores de cables",
           "category": "tecnologia",
           "subcategory": "Computadora y escritorio",
-          "image": "./img/placeholder.png"
+          "image": "./img/tecnologia/organizadores-de-cables.webp",
+          "imageAlt": "Organizadores de cables"
         },
         {
           "id": "tecnologia-accesorios-para-escritorio",
           "name": "Accesorios para escritorio",
           "category": "tecnologia",
           "subcategory": "Computadora y escritorio",
-          "image": "./img/placeholder.png"
+          "image": "./img/tecnologia/accesorios-de-escritorio.webp",
+          "imageAlt": "Accesorios para escritorio"
         },
         {
           "id": "tecnologia-audifonos-inalambricos",
           "name": "Audífonos inalámbricos",
           "category": "tecnologia",
           "subcategory": "Audio",
-          "image": "./img/placeholder.png"
+          "image": "./img/tecnologia/audifonos-in-alambricos.webp",
+          "imageAlt": "Audífonos inalámbricos"
         },
         {
           "id": "tecnologia-audifonos-de-diadema",
           "name": "Audífonos de diadema",
           "category": "tecnologia",
           "subcategory": "Audio",
-          "image": "./img/placeholder.png"
+          "image": "./img/tecnologia/audifonos-de-daiadema.webp",
+          "imageAlt": "Audífonos de diadema"
         },
         {
           "id": "tecnologia-memorias-usb",
@@ -687,7 +742,8 @@
           "name": "Baterías portátiles (power banks)",
           "category": "tecnologia",
           "subcategory": "Accesorios portátiles",
-          "image": "./img/placeholder.png"
+          "image": "./img/tecnologia/power-bank.webp",
+          "imageAlt": "Baterías portátiles (power banks)"
         },
         {
           "id": "tecnologia-soportes-para-celular",
@@ -701,7 +757,8 @@
           "name": "Gadgets y accesorios tecnológicos en general",
           "category": "tecnologia",
           "subcategory": "Otros accesorios",
-          "image": "./img/placeholder.png"
+          "image": "./img/tecnologia/gadgets-y-accesorios-tecnologicos-en-general.webp",
+          "imageAlt": "Gadgets y accesorios tecnológicos en general"
         }
       ],
       "note": "Preferentemente en colores pastel, aunque cualquier color está bien."
