@@ -773,105 +773,120 @@
           "name": "Marcadores de colores",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/marcadores-de-colores.webp",
+          "imageAlt": "Marcadores de colores"
         },
         {
           "id": "papeleria-marcadores-a-base-de-alcohol",
-          "name": "Marcadores a base de alcohol",
+          "name": "Marcadores acrílicos",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/marcadores-acrilicos.webp",
+          "imageAlt": "Estuche de 48 marcadores acrílicos de punta pincel"
         },
         {
           "id": "papeleria-plumones-de-punta-pincel",
           "name": "Plumones de punta pincel",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/plumones-de-punta-pincel.webp",
+          "imageAlt": "Plumones de punta pincel"
         },
         {
           "id": "papeleria-resaltadores-pastel",
           "name": "Resaltadores pastel",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/resaltadores-pastel.webp",
+          "imageAlt": "Resaltadores pastel"
         },
         {
           "id": "papeleria-plumas-de-gel",
           "name": "Plumas de gel",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/plumas-de-gel.webp",
+          "imageAlt": "Plumas de gel"
         },
         {
           "id": "papeleria-plumas-de-colores",
           "name": "Plumas de colores",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/plumas-de-colores.webp",
+          "imageAlt": "Plumas de colores"
         },
         {
           "id": "papeleria-material-para-dibujo",
           "name": "Material para dibujo",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/material-para-dibujo.webp",
+          "imageAlt": "Material para dibujo"
         },
         {
           "id": "papeleria-lapices-de-colores",
           "name": "Lápices de colores",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/lapices-de-colores.webp",
+          "imageAlt": "Lápices de colores"
         },
         {
           "id": "papeleria-libretas",
           "name": "Libretas",
           "category": "papeleria",
           "subcategory": "Libretas y organización",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/libretas.webp",
+          "imageAlt": "Libretas"
         },
         {
           "id": "papeleria-cuadernos",
           "name": "Cuadernos",
           "category": "papeleria",
           "subcategory": "Libretas y organización",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/cuadernos.webp",
+          "imageAlt": "Cuadernos"
         },
         {
           "id": "papeleria-agendas",
           "name": "Agendas",
           "category": "papeleria",
           "subcategory": "Libretas y organización",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/agendas-optimizado.webp",
+          "imageAlt": "Agendas"
         },
         {
           "id": "papeleria-estuches-para-plumas",
           "name": "Estuches para plumas",
           "category": "papeleria",
           "subcategory": "Libretas y organización",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/estuches-para-plumas.webp",
+          "imageAlt": "Estuches para plumas"
         },
         {
           "id": "papeleria-separadores-de-libros",
           "name": "Separadores de libros",
           "category": "papeleria",
           "subcategory": "Libretas y organización",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/separadores-de-libros.webp",
+          "imageAlt": "Separadores de libros"
         },
         {
           "id": "papeleria-stickers",
           "name": "Stickers",
           "category": "papeleria",
           "subcategory": "Decoración",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/stickers-optimizado.webp",
+          "imageAlt": "Stickers"
         },
         {
           "id": "papeleria-washi-tapes",
           "name": "Washi tapes",
           "category": "papeleria",
           "subcategory": "Decoración",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/washi-tapes.webp",
+          "imageAlt": "Washi tapes"
         }
       ]
     },
