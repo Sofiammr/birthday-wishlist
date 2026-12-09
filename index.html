@@ -17,7 +17,6 @@
     <header class="site-header" id="inicio">
       <div class="container site-container d-flex align-items-center justify-content-between gap-3">
         <a class="brand" href="#inicio"><span aria-hidden="true">♡</span> Sofi's Wishlist</a>
-        <a class="nav-link-pill" href="#regalos">Ver categorías</a>
       </div>
     </header>
 
@@ -55,7 +54,6 @@
             <span class="visually-hidden" id="search-help">Busca por nombre, autor, artista, categoría o versión.</span>
           </div>
         </div>
-        <nav id="category-nav" class="category-nav d-flex flex-wrap gap-2" aria-label="Categorías de regalos" hidden></nav>
         <p id="catalog-status" class="catalog-status" role="status">Cargando categorías…</p>
         <div id="category-list" class="category-list"></div>
         <noscript>Activa JavaScript para ver las categorías y buscar regalos.</noscript>
@@ -65,9 +63,12 @@
     <footer class="site-footer">
       <div class="container site-container d-flex flex-wrap align-items-center justify-content-between gap-3">
         <span class="brand"><span aria-hidden="true">♡</span> Sofi's Wishlist</span>
-        <a class="nav-link-pill" href="#inicio">Volver al inicio</a>
       </div>
     </footer>
+
+    <button class="back-to-top" type="button" aria-label="Volver al inicio" hidden>
+      <span aria-hidden="true">↑</span>
+    </button>
 
     <template id="makeup-palette-template">
       <section class="makeup-palette" aria-labelledby="makeup-palette-title">

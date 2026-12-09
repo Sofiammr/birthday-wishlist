@@ -1,11 +1,12 @@
 "use strict";
 
 const search = document.querySelector("#gift-search");
-const navigation = document.querySelector("#category-nav");
 const categoryList = document.querySelector("#category-list");
 const status = document.querySelector("#catalog-status");
 const giftTemplate = document.querySelector("#gift-template");
+const backToTop = document.querySelector(".back-to-top");
 const placeholder = "./img/placeholder.png";
+const accordionName = "gift-categories";
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -66,6 +67,7 @@ function groupGifts(gifts) {
 function createCategory(category) {
   const details = element("details", "category");
   details.id = category.id;
+  details.setAttribute("name", accordionName);
   const summary = element("summary");
   const icon = element("span", "category-icon", category.icon);
   icon.setAttribute("aria-hidden", "true");
@@ -80,9 +82,6 @@ function createCategory(category) {
   const subnav = element("nav", "subcategory-nav d-flex flex-wrap gap-2");
   subnav.setAttribute("aria-label", `Subcategorías de ${category.name}`);
   body.append(subnav);
-
-  const link = element("a", "nav-link-pill", category.name);
-  link.href = "#" + category.id;
 
   const entries = [];
   for (const [index, [label, gifts]] of [...groupGifts(category.gifts)].entries()) {
@@ -118,35 +117,37 @@ function createCategory(category) {
   }
 
   subnav.hidden = !subnav.childElementCount;
-  return { details, link, entries, summary, subnav };
+  return { details, entries, summary, subnav };
 }
 
 function initCatalog(categories) {
   const views = categories.map(createCategory);
   const hasGifts = categories.some(category => category.gifts.length > 0);
-  let previousOpen = null;
-  let active = null;
+  let previousOpen;
 
   function openFromHash(shouldScroll = false) {
-    active?.link.removeAttribute("aria-current");
     const target = document.getElementById(location.hash.slice(1));
-    active = views.find(view => target && view.details.contains(target) && !view.details.hidden);
-    if (!active) return;
-    active.details.open = true;
-    active.link.setAttribute("aria-current", "location");
-    if (shouldScroll) target.scrollIntoView();
+    const view = views.find(({ details }) => target && details.contains(target) && !details.hidden);
+    if (!view || target.closest("[hidden]")) return;
+    const wasClosed = !view.details.open;
+    view.details.open = true;
+    if (shouldScroll || wasClosed) target.scrollIntoView();
   }
 
   for (const view of views) {
-    navigation.append(view.link);
     categoryList.append(view.details);
-    view.link.addEventListener("click", () => {
-      view.details.open = true;
-      view.summary.focus({ preventScroll: true });
+    view.summary.addEventListener("click", () => {
+      if (view.details.open || previousOpen !== undefined) return;
+      requestAnimationFrame(() => {
+        if (!view.details.open) return;
+        const { top, bottom } = view.summary.getBoundingClientRect();
+        if (top < 0 || bottom > window.innerHeight) {
+          view.summary.scrollIntoView({ block: "nearest" });
+        }
+      });
     });
   }
 
-  navigation.hidden = false;
   search.disabled = false;
   status.textContent = hasGifts ? "" : "Próximamente encontrarás aquí mis ideas de regalo.";
   status.hidden = hasGifts;
@@ -156,9 +157,12 @@ function initCatalog(categories) {
   search.addEventListener("input", () => {
     const query = normalize(search.value.trim());
     const terms = query ? query.split(/\s+/) : [];
-    if (query && !previousOpen) previousOpen = views.map(view => view.details.open);
+    if (query && previousOpen === undefined) {
+      previousOpen = views.find(({ details }) => details.open)?.details ?? null;
+      for (const { details } of views) details.removeAttribute("name");
+    }
     let total = 0;
-    for (const [index, view] of views.entries()) {
+    for (const view of views) {
       let count = 0;
       for (const { section, cards, groupLink } of view.entries) {
         let groupCount = 0;
@@ -173,13 +177,15 @@ function initCatalog(categories) {
       }
       total += count;
       view.subnav.hidden = !view.entries.some(({ groupLink }) => groupLink && !groupLink.hidden);
-      view.details.hidden = view.link.hidden = Boolean(query) && count === 0;
+      view.details.hidden = Boolean(query) && count === 0;
       if (query) view.details.open = count > 0;
-      else if (previousOpen) view.details.open = previousOpen[index];
+      else if (previousOpen !== undefined) view.details.open = view.details === previousOpen;
     }
-    if (!query) previousOpen = null;
+    if (!query && previousOpen !== undefined) {
+      for (const { details } of views) details.setAttribute("name", accordionName);
+      previousOpen = undefined;
+    }
 
-    navigation.hidden = Boolean(query) && total === 0;
     status.hidden = !query && hasGifts;
     if (query) {
       status.textContent = total === 0 ? "No se encontraron regalos." :
@@ -202,4 +208,14 @@ async function loadCatalog() {
   }
 }
 
+function updateBackToTop() {
+  backToTop.hidden = window.scrollY < 400;
+}
+
+window.addEventListener("scroll", updateBackToTop, { passive: true });
+backToTop.addEventListener("click", () => {
+  document.querySelector("#inicio .brand").focus({ preventScroll: true });
+  window.scrollTo({ top: 0 });
+});
+updateBackToTop();
 loadCatalog();

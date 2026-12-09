@@ -120,7 +120,26 @@ h1 em { display: block; color: #80527f; font-style: normal; }
 .search-box .form-control { min-height: 44px; border-color: #bfcde4; border-radius: 999px; padding-inline-start: 2.5rem; }
 .search-icon { position: absolute; top: 14px; left: 16px; height: 12px; width: 12px; border: 2px solid var(--blue); border-radius: 50%; pointer-events: none; }
 .search-icon::after { content: ""; position: absolute; width: 7px; height: 2px; background: var(--blue); transform: rotate(45deg); top: 9px; left: 7px; }
-.category-nav { margin-block: 1.2rem; }
+.wishlist-heading { margin-bottom: 1.2rem; }
+.back-to-top {
+  position: fixed;
+  z-index: 2;
+  right: max(.65rem, env(safe-area-inset-right));
+  bottom: max(.65rem, env(safe-area-inset-bottom));
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid #bfcde4;
+  border-radius: 50%;
+  color: #415678;
+  background: var(--sky);
+  box-shadow: 0 2px 8px #637fa633;
+  font-size: 1.3rem;
+  line-height: 1;
+}
+.back-to-top:hover { background: var(--paper); }
 .category-list { display: grid; gap: .65rem; }
 .category { scroll-margin-top: 1rem; border: 1px solid var(--line); border-radius: 1rem; background: white; }
 .category[open] { border-color: #afbfda; }
