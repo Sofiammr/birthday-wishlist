@@ -343,7 +343,7 @@
           "name": "El retrato de Dorian Gray",
           "category": "libros",
           "subcategory": "Literatura clásica y gótica",
-          "image": "./img/libros/el-retato-de-dorian-gray.webp",
+          "image": "./img/libros/el-retrato-de-dorian-gray.webp",
           "author": "Oscar Wilde",
           "imageAlt": "Portada de El retrato de Dorian Gray (Oscar Wilde)"
         },
@@ -352,7 +352,7 @@
           "name": "De profundis",
           "category": "libros",
           "subcategory": "Literatura clásica y gótica",
-          "image": "./img/libros/de-profindis.webp",
+          "image": "./img/libros/de-profundis.webp",
           "author": "Oscar Wilde",
           "imageAlt": "Portada de De profundis (Oscar Wilde)"
         },
@@ -719,7 +719,7 @@
           "name": "Audífonos inalámbricos",
           "category": "tecnologia",
           "subcategory": "Audio",
-          "image": "./img/tecnologia/audifonos-in-alambricos.webp",
+          "image": "./img/tecnologia/audifonos-inalambricos.webp",
           "imageAlt": "Audífonos inalámbricos"
         },
         {
@@ -727,7 +727,7 @@
           "name": "Audífonos de diadema",
           "category": "tecnologia",
           "subcategory": "Audio",
-          "image": "./img/tecnologia/audifonos-de-daiadema.webp",
+          "image": "./img/tecnologia/audifonos-de-diadema.webp",
           "imageAlt": "Audífonos de diadema"
         },
         {
@@ -900,56 +900,56 @@
           "name": "Peluches",
           "category": "merch",
           "subcategory": "Coleccionables",
-          "image": "./img/placeholder.png"
+          "image": "./img/merch/peluches.jpg"
         },
         {
           "id": "merch-pines",
           "name": "Pines",
           "category": "merch",
           "subcategory": "Coleccionables",
-          "image": "./img/placeholder.png"
+          "image": "./img/merch/pines.webp"
         },
         {
           "id": "merch-figuras-coleccionables",
           "name": "Figuras coleccionables",
           "category": "merch",
           "subcategory": "Coleccionables",
-          "image": "./img/placeholder.png"
+          "image": "./img/merch/figuras-coleccionables.jpg"
         },
         {
           "id": "merch-photocards",
           "name": "Photocards",
           "category": "merch",
           "subcategory": "Coleccionables",
-          "image": "./img/placeholder.png"
+          "image": "./img/merch/photocards.jpg"
         },
         {
           "id": "merch-posteres",
           "name": "Pósteres",
           "category": "merch",
           "subcategory": "Decoración",
-          "image": "./img/placeholder.png"
+          "image": "./img/merch/posters.jpg"
         },
         {
           "id": "merch-stickers-de-mis-artistas-y-personajes-favoritos",
           "name": "Stickers de mis artistas y personajes favoritos",
           "category": "merch",
           "subcategory": "Decoración",
-          "image": "./img/placeholder.png"
+          "image": "./img/merch/stickers-personajes.webp"
         },
         {
           "id": "merch-articulos-decorativos",
           "name": "Artículos decorativos",
           "category": "merch",
           "subcategory": "Decoración",
-          "image": "./img/placeholder.png"
+          "image": "./img/merch/articulos-decorativos.jpg"
         },
         {
           "id": "merch-llaveros",
           "name": "Llaveros",
           "category": "merch",
           "subcategory": "Accesorios y artículos de uso diario",
-          "image": "./img/placeholder.png"
+          "image": "./img/merch/llaveros.jpg"
         },
         {
           "id": "merch-tazas",
@@ -963,21 +963,21 @@
           "name": "Tote bags de mis artistas y personajes favoritos",
           "category": "merch",
           "subcategory": "Accesorios y artículos de uso diario",
-          "image": "./img/placeholder.png"
+          "image": "./img/merch/totebag.jpg"
         },
         {
           "id": "merch-bolsitas",
           "name": "Bolsitas",
           "category": "merch",
           "subcategory": "Accesorios y artículos de uso diario",
-          "image": "./img/placeholder.png"
+          "image": "./img/merch/bolsitas.webp"
         },
         {
           "id": "merch-accesorios",
           "name": "Accesorios",
           "category": "merch",
           "subcategory": "Accesorios y artículos de uso diario",
-          "image": "./img/placeholder.png"
+          "image": "./img/merch/accesorios.webp"
         }
       ],
       "note": "Mis favoritos son BTS, BT21, Hatsune Miku, Sanrio, Cinnamoroll (especialmente) y Harry Potter.",
@@ -997,10 +997,11 @@
       "gifts": [
         {
           "id": "ropa-playeras",
-          "name": "Playeras",
+          "name": "Blusas",
           "category": "ropa",
           "subcategory": "Ropa (talla M)",
-          "image": "./img/placeholder.png",
+          "image": "./img/ropa/blusas.png",
+          "imageAlt": "Selección de blusas negras de encaje",
           "size": "M (mediana)"
         },
         {
@@ -1008,7 +1009,7 @@
           "name": "Sudaderas",
           "category": "ropa",
           "subcategory": "Ropa (talla M)",
-          "image": "./img/placeholder.png",
+          "image": "./img/ropa/sudaderas.jpg",
           "size": "M (mediana)"
         },
         {
@@ -1016,7 +1017,7 @@
           "name": "Suéteres",
           "category": "ropa",
           "subcategory": "Ropa (talla M)",
-          "image": "./img/placeholder.png",
+          "image": "./img/ropa/sueters.jpg",
           "size": "M (mediana)"
         },
         {
@@ -1024,7 +1025,7 @@
           "name": "Pijamas",
           "category": "ropa",
           "subcategory": "Ropa (talla M)",
-          "image": "./img/placeholder.png",
+          "image": "./img/ropa/pijamas.jpg",
           "size": "M (mediana)"
         },
         {
@@ -1032,15 +1033,16 @@
           "name": "Ropa de BTS",
           "category": "ropa",
           "subcategory": "Ropa (talla M)",
-          "image": "./img/placeholder.png",
-          "size": "M (mediana)"
+          "image": "./img/ropa/ropa-de-bts.jpg",
+          "size": "M (mediana)",
+          "description": "Preferentemente con estampados creativos. Imagen meramente ilustrativa (pero si encuentran exactamente esa, mejor)."
         },
         {
           "id": "ropa-ropa-de-sanrio",
           "name": "Ropa de Sanrio",
           "category": "ropa",
           "subcategory": "Ropa (talla M)",
-          "image": "./img/placeholder.png",
+          "image": "./img/ropa/ropa-de-sanrio.jpg",
           "size": "M (mediana)"
         },
         {
@@ -1048,63 +1050,57 @@
           "name": "Bolsas",
           "category": "ropa",
           "subcategory": "Bolsas",
-          "image": "./img/placeholder.png"
-        },
-        {
-          "id": "ropa-tote-bags",
-          "name": "Tote bags",
-          "category": "ropa",
-          "subcategory": "Bolsas",
-          "image": "./img/placeholder.png"
+          "image": "./img/ropa/bolsas.png"
         },
         {
           "id": "ropa-collares",
           "name": "Collares",
           "category": "ropa",
           "subcategory": "Joyería",
-          "image": "./img/placeholder.png"
+          "image": "./img/ropa/collares.jpg"
         },
         {
           "id": "ropa-pulseras",
           "name": "Pulseras",
           "category": "ropa",
           "subcategory": "Joyería",
-          "image": "./img/placeholder.png"
+          "image": "./img/ropa/pulseras.jpg"
         },
         {
           "id": "ropa-aretes",
           "name": "Aretes",
           "category": "ropa",
           "subcategory": "Joyería",
-          "image": "./img/placeholder.png"
+          "image": "./img/ropa/aretes.jpg"
         },
         {
           "id": "ropa-anillos",
           "name": "Anillos",
           "category": "ropa",
           "subcategory": "Joyería",
-          "image": "./img/placeholder.png"
+          "image": "./img/ropa/anillos.jpg"
         },
         {
           "id": "ropa-monos",
-          "name": "Moños",
+          "name": "Pinzas para el cabello",
           "category": "ropa",
           "subcategory": "Otros accesorios",
-          "image": "./img/placeholder.png"
+          "image": "./img/ropa/pinza-para-el-cabello.jpg",
+          "imageAlt": "Pinza plateada para el cabello en forma de araña"
         },
         {
           "id": "ropa-accesorios-para-el-cabello",
           "name": "Accesorios para el cabello",
           "category": "ropa",
           "subcategory": "Otros accesorios",
-          "image": "./img/placeholder.png"
+          "image": "./img/ropa/accesorios-para-el-cabello.jpg"
         },
         {
           "id": "ropa-calcetines-bonitos",
           "name": "Calcetines bonitos",
           "category": "ropa",
           "subcategory": "Otros accesorios",
-          "image": "./img/placeholder.png"
+          "image": "./img/ropa/calcetines.jpg"
         }
       ],
       "note": "Talla de ropa M (mediana)."
@@ -1119,63 +1115,63 @@
           "name": "Paletas de sombras",
           "category": "belleza",
           "subcategory": "Maquillaje",
-          "image": "./img/placeholder.png"
+          "image": "./img/belleza/paleta-de-sombras.jpg"
         },
         {
           "id": "belleza-tintas-labiales",
           "name": "Tintas labiales",
           "category": "belleza",
           "subcategory": "Maquillaje",
-          "image": "./img/placeholder.png"
+          "image": "./img/belleza/tintas-labiales.avif"
         },
         {
           "id": "belleza-labiales",
           "name": "Labiales",
           "category": "belleza",
           "subcategory": "Maquillaje",
-          "image": "./img/placeholder.png"
+          "image": "./img/belleza/labiales.webp"
         },
         {
           "id": "belleza-gloss",
           "name": "Gloss",
           "category": "belleza",
           "subcategory": "Maquillaje",
-          "image": "./img/placeholder.png"
+          "image": "./img/belleza/gloss.webp"
         },
         {
           "id": "belleza-rubores",
           "name": "Rubores",
           "category": "belleza",
           "subcategory": "Maquillaje",
-          "image": "./img/placeholder.png"
+          "image": "./img/belleza/rubores.jpg"
         },
         {
           "id": "belleza-maquillaje-de-bt21-o-sanrio",
           "name": "Maquillaje de BT21 o Sanrio",
           "category": "belleza",
           "subcategory": "Maquillaje",
-          "image": "./img/placeholder.png"
+          "image": "./img/belleza/maquillaje-bt21.jpg"
         },
         {
           "id": "belleza-perfumes",
           "name": "Perfumes",
           "category": "belleza",
           "subcategory": "Fragancias",
-          "image": "./img/placeholder.png"
+          "image": "./img/belleza/perfume.jpg"
         },
         {
           "id": "belleza-brochas-de-maquillaje",
           "name": "Brochas de maquillaje",
           "category": "belleza",
           "subcategory": "Herramientas y accesorios",
-          "image": "./img/placeholder.png"
+          "image": "./img/belleza/brochas-de-maquillaje.jpg"
         },
         {
           "id": "belleza-productos-y-accesorios-de-belleza",
           "name": "Productos y accesorios de belleza",
           "category": "belleza",
           "subcategory": "Herramientas y accesorios",
-          "image": "./img/placeholder.png"
+          "image": "./img/belleza/productos-de-belleza.jpg"
         }
       ]
     },
