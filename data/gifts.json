@@ -10,7 +10,7 @@
           "name": "2 Cool 4 Skool",
           "category": "bts-grupales",
           "subcategory": "Cualquier versión",
-          "image": "./img/portadas/bts-grupales-2-cool-4-skool-cualquier-version.jpg",
+          "image": "./img/portadas/bts-grupales-2-cool-4-skool-cualquier-version.webp",
           "artist": "BTS",
           "version": "Cualquier versión",
           "imageAlt": "Portada de 2 Cool 4 Skool"
@@ -20,7 +20,7 @@
           "name": "The Most Beautiful Moment in Life, Pt. 1",
           "category": "bts-grupales",
           "subcategory": "Cualquier versión",
-          "image": "./img/portadas/bts-grupales-the-most-beautiful-moment-in-life-pt-1-cualquier-version.jpg",
+          "image": "./img/portadas/bts-grupales-the-most-beautiful-moment-in-life-pt-1-cualquier-version.webp",
           "artist": "BTS",
           "version": "Cualquier versión",
           "imageAlt": "Portada de The Most Beautiful Moment in Life, Pt. 1"
@@ -40,7 +40,7 @@
           "name": "Love Yourself: Her",
           "category": "bts-grupales",
           "subcategory": "Cualquier versión",
-          "image": "./img/portadas/bts-grupales-love-yourself-her-cualquier-version.jpg",
+          "image": "./img/portadas/bts-grupales-love-yourself-her-cualquier-version.webp",
           "artist": "BTS",
           "version": "Cualquier versión",
           "imageAlt": "Portada de Love Yourself: Her"
@@ -50,7 +50,7 @@
           "name": "Love Yourself: Tear",
           "category": "bts-grupales",
           "subcategory": "Cualquier versión",
-          "image": "./img/portadas/bts-grupales-love-yourself-tear-cualquier-version.jpg",
+          "image": "./img/portadas/bts-grupales-love-yourself-tear-cualquier-version.webp",
           "artist": "BTS",
           "version": "Cualquier versión",
           "imageAlt": "Portada de Love Yourself: Tear"
@@ -60,7 +60,7 @@
           "name": "Map of the Soul: Persona",
           "category": "bts-grupales",
           "subcategory": "Cualquier versión",
-          "image": "./img/portadas/bts-grupales-map-of-the-soul-persona-cualquier-version.jpg",
+          "image": "./img/portadas/bts-grupales-map-of-the-soul-persona-cualquier-version.webp",
           "artist": "BTS",
           "version": "Cualquier versión",
           "imageAlt": "Portada de Map of the Soul: Persona"
@@ -70,7 +70,7 @@
           "name": "BE",
           "category": "bts-grupales",
           "subcategory": "Cualquier versión",
-          "image": "./img/portadas/bts-grupales-be-cualquier-version.jpg",
+          "image": "./img/portadas/bts-grupales-be-cualquier-version.webp",
           "artist": "BTS",
           "version": "Cualquier versión",
           "imageAlt": "Portada de BE"
@@ -80,7 +80,7 @@
           "name": "Proof",
           "category": "bts-grupales",
           "subcategory": "Cualquier versión",
-          "image": "./img/portadas/bts-grupales-proof-cualquier-version.jpg",
+          "image": "./img/portadas/bts-grupales-proof-cualquier-version.webp",
           "artist": "BTS",
           "version": "Cualquier versión",
           "imageAlt": "Portada de Proof"
@@ -244,7 +244,7 @@
           "name": "The Astronaut",
           "category": "bts-individuales",
           "subcategory": "Jin",
-          "image": "./img/portadas/bts-individuales-the-astronaut.jpg",
+          "image": "./img/portadas/bts-individuales-the-astronaut.webp",
           "artist": "Jin",
           "imageAlt": "Portada de The Astronaut"
         },
@@ -253,7 +253,7 @@
           "name": "Happy",
           "category": "bts-individuales",
           "subcategory": "Jin",
-          "image": "./img/portadas/bts-individuales-happy.jpg",
+          "image": "./img/portadas/bts-individuales-happy.webp",
           "artist": "Jin",
           "imageAlt": "Portada de Happy"
         },
@@ -262,7 +262,7 @@
           "name": "Echo",
           "category": "bts-individuales",
           "subcategory": "Jin",
-          "image": "./img/portadas/bts-individuales-echo.jpg",
+          "image": "./img/portadas/bts-individuales-echo.webp",
           "artist": "Jin",
           "imageAlt": "Portada de Echo"
         },
@@ -289,7 +289,7 @@
           "name": "Hope on the Street Vol. 1",
           "category": "bts-individuales",
           "subcategory": "j-hope",
-          "image": "./img/portadas/bts-individuales-hope-on-the-street-vol-1.jpg",
+          "image": "./img/portadas/bts-individuales-hope-on-the-street-vol-1.webp",
           "artist": "j-hope",
           "imageAlt": "Portada de Hope on the Street Vol. 1"
         },
@@ -307,7 +307,7 @@
           "name": "Layover",
           "category": "bts-individuales",
           "subcategory": "V",
-          "image": "./img/portadas/bts-individuales-layover.jpg",
+          "image": "./img/portadas/bts-individuales-layover.webp",
           "artist": "V",
           "imageAlt": "Portada de Layover"
         },
@@ -397,7 +397,7 @@
           "name": "El extraño caso del Dr. Jekyll y Mr. Hyde",
           "category": "libros",
           "subcategory": "Literatura clásica y gótica",
-          "image": "./img/portadas/libros-el-extrano-caso-del-dr-jekyll-y-mr-hyde.jpg",
+          "image": "./img/portadas/libros-el-extrano-caso-del-dr-jekyll-y-mr-hyde.webp",
           "author": "Robert Louis Stevenson",
           "imageAlt": "Portada de El extraño caso del Dr. Jekyll y Mr. Hyde"
         },
@@ -406,7 +406,7 @@
           "name": "El fantasma de la ópera",
           "category": "libros",
           "subcategory": "Literatura clásica y gótica",
-          "image": "./img/portadas/libros-el-fantasma-de-la-opera.jpg",
+          "image": "./img/portadas/libros-el-fantasma-de-la-opera.webp",
           "author": "Gaston Leroux",
           "imageAlt": "Portada de El fantasma de la ópera"
         },
@@ -424,7 +424,7 @@
           "name": "Narraciones extraordinarias",
           "category": "libros",
           "subcategory": "Edgar Allan Poe",
-          "image": "./img/portadas/libros-narraciones-extraordinarias.jpg",
+          "image": "./img/portadas/libros-narraciones-extraordinarias.webp",
           "author": "Edgar Allan Poe",
           "imageAlt": "Portada de Narraciones extraordinarias"
         },
@@ -442,7 +442,7 @@
           "name": "El cuervo y otros poemas",
           "category": "libros",
           "subcategory": "Edgar Allan Poe",
-          "image": "./img/portadas/libros-el-cuervo-y-otros-poemas.jpg",
+          "image": "./img/portadas/libros-el-cuervo-y-otros-poemas.webp",
           "author": "Edgar Allan Poe",
           "imageAlt": "Portada de El cuervo y otros poemas"
         },
@@ -496,7 +496,7 @@
           "name": "Demian",
           "category": "libros",
           "subcategory": "Literatura psicológica y existencialista",
-          "image": "./img/portadas/libros-demian.jpg",
+          "image": "./img/portadas/libros-demian.webp",
           "author": "Hermann Hesse",
           "imageAlt": "Portada de Demian"
         },
@@ -773,105 +773,120 @@
           "name": "Marcadores de colores",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/marcadores-de-colores.webp",
+          "imageAlt": "Marcadores de colores"
         },
         {
           "id": "papeleria-marcadores-acrilicos",
           "name": "Marcadores acrílicos",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/marcadores-acrilicos.webp",
+          "imageAlt": "Estuche de 48 marcadores acrílicos de punta pincel"
         },
         {
           "id": "papeleria-plumones-de-punta-pincel",
           "name": "Plumones de punta pincel",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/plumones-de-punta-pincel.webp",
+          "imageAlt": "Plumones de punta pincel"
         },
         {
           "id": "papeleria-resaltadores-pastel",
           "name": "Resaltadores pastel",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/resaltadores-pastel.webp",
+          "imageAlt": "Resaltadores pastel"
         },
         {
           "id": "papeleria-plumas-de-gel",
           "name": "Plumas de gel",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/plumas-de-gel.webp",
+          "imageAlt": "Plumas de gel"
         },
         {
           "id": "papeleria-plumas-de-colores",
           "name": "Plumas de colores",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/plumas-de-colores.webp",
+          "imageAlt": "Plumas de colores"
         },
         {
           "id": "papeleria-material-para-dibujo",
           "name": "Material para dibujo",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/material-para-dibujo.webp",
+          "imageAlt": "Material para dibujo"
         },
         {
           "id": "papeleria-lapices-de-colores",
           "name": "Lápices de colores",
           "category": "papeleria",
           "subcategory": "Escritura y dibujo",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/lapices-de-colores.webp",
+          "imageAlt": "Lápices de colores"
         },
         {
           "id": "papeleria-libretas",
           "name": "Libretas",
           "category": "papeleria",
           "subcategory": "Libretas y organización",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/libretas.webp",
+          "imageAlt": "Libretas"
         },
         {
           "id": "papeleria-cuadernos",
           "name": "Cuadernos",
           "category": "papeleria",
           "subcategory": "Libretas y organización",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/cuadernos.webp",
+          "imageAlt": "Cuadernos"
         },
         {
           "id": "papeleria-agendas",
           "name": "Agendas",
           "category": "papeleria",
           "subcategory": "Libretas y organización",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/agendas-optimizado.webp",
+          "imageAlt": "Agendas"
         },
         {
           "id": "papeleria-estuches-para-plumas",
           "name": "Estuches para plumas",
           "category": "papeleria",
           "subcategory": "Libretas y organización",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/estuches-para-plumas.webp",
+          "imageAlt": "Estuches para plumas"
         },
         {
           "id": "papeleria-separadores-de-libros",
           "name": "Separadores de libros",
           "category": "papeleria",
           "subcategory": "Libretas y organización",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/separadores-de-libros.webp",
+          "imageAlt": "Separadores de libros"
         },
         {
           "id": "papeleria-stickers",
           "name": "Stickers",
           "category": "papeleria",
           "subcategory": "Decoración",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/stickers-optimizado.webp",
+          "imageAlt": "Stickers"
         },
         {
           "id": "papeleria-washi-tapes",
           "name": "Washi tapes",
           "category": "papeleria",
           "subcategory": "Decoración",
-          "image": "./img/placeholder.png"
+          "image": "./img/papeleria/washi-tapes.webp",
+          "imageAlt": "Washi tapes"
         }
       ]
     },
