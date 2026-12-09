@@ -133,6 +133,62 @@ h1 em { display: block; color: #80527f; font-style: normal; }
 .category:nth-child(even) .category-icon { color: #526487; background: var(--sky); }
 .category-body { padding: .25rem .9rem 1rem; }
 .category-note { color: var(--muted); margin-bottom: .75rem; }
+.makeup-palette {
+  margin-bottom: 1rem;
+  padding: clamp(.85rem, 3vw, 1.25rem);
+  border: 1px solid #e6d9ee;
+  border-radius: 1rem;
+  background: linear-gradient(125deg, #fff9fc, #f2ebfb);
+}
+
+.makeup-palette h3 { font-size: clamp(1.1rem, 3vw, 1.4rem); }
+.makeup-palette h3 span { color: #80527f; }
+.makeup-palette > p { margin-bottom: .75rem; }
+.makeup-palette .makeup-palette-note { margin: 0; color: var(--muted); font-weight: 600; }
+.makeup-swatches {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .75rem .25rem;
+  margin: 0 0 .85rem;
+  padding: 0;
+  list-style: none;
+}
+
+.makeup-swatches li {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: .3rem;
+  text-align: center;
+  overflow-wrap: anywhere;
+  font-size: .875rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.makeup-swatch {
+  width: min(100%, 2.4rem);
+  aspect-ratio: 1;
+  border: 1px solid #5147604d;
+  border-radius: .75rem;
+  background: var(--swatch);
+}
+
+.makeup-swatch--glitter {
+  background:
+    radial-gradient(circle at 25% 30%, #fff 0 1px, transparent 1.6px) 0 0 / 8px 9px,
+    radial-gradient(circle at 50% 60%, #f6f7ff 0 1px, transparent 1.4px) 2px 3px / 11px 7px,
+    linear-gradient(135deg, #77788e, #dde0ec 50%, #9b9caf);
+}
+.makeup-swatch--pearlescent {
+  background: radial-gradient(ellipse at 30% 25%, #fff, #f3e9fa 32%, #c6cce4 72%, #ffeff5);
+}
+.makeup-swatch--iridescent { background: linear-gradient(130deg, #b6b1ea, #ebc7e9, #fdf0bf, #a9e6de, #b5b5ec); }
+.makeup-swatch--metallic { background: linear-gradient(145deg, #55586d, #aeb3c6 31%, #fff 44%, #9399ad 52%, #dfe1eb 70%, #686c81); }
+
+@media (min-width: 768px) {
+  .makeup-swatches { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+}
 .subcategory-nav { margin-bottom: 1rem; }
 .gift-group h3 { scroll-margin-top: 1rem; }
 .catalog-status, .empty-category { color: var(--muted); }

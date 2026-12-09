@@ -73,6 +73,9 @@ function createCategory(category) {
   const body = element("div", "category-body");
   details.append(summary, body);
   if (category.note) body.append(element("p", "category-note", category.note));
+  if (category.id === "belleza") {
+    body.append(document.querySelector("#makeup-palette-template").content.cloneNode(true));
+  }
 
   const subnav = element("nav", "subcategory-nav d-flex flex-wrap gap-2");
   subnav.setAttribute("aria-label", `Subcategorías de ${category.name}`);
