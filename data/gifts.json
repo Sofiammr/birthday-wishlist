@@ -1186,63 +1186,63 @@
           "name": "Lucas Muecas",
           "category": "comida-y-snacks",
           "subcategory": "Dulces con chile",
-          "image": "./img/comida/dulces-con-chile.png"
+          "image": "./img/comida/lucas-muecas.jpg"
         },
         {
           "id": "comida-lucas-gusano",
           "name": "Lucas Gusano",
           "category": "comida-y-snacks",
           "subcategory": "Dulces con chile",
-          "image": "./img/comida/dulces-con-chile.png"
+          "image": "./img/comida/lucas-gusano.jpg"
         },
         {
           "id": "comida-lucas-salsagheti",
           "name": "Lucas Salsagheti",
           "category": "comida-y-snacks",
           "subcategory": "Dulces con chile",
-          "image": "./img/comida/dulces-con-chile.png"
+          "image": "./img/comida/lucas-salsagheti.png"
         },
         {
           "id": "comida-rocaletas",
           "name": "Rocaletas",
           "category": "comida-y-snacks",
           "subcategory": "Dulces con chile",
-          "image": "./img/comida/dulces-con-chile.png"
+          "image": "./img/comida/rocaleta.jpg"
         },
         {
           "id": "comida-pulparindos",
           "name": "Pulparindos",
           "category": "comida-y-snacks",
           "subcategory": "Dulces con chile",
-          "image": "./img/comida/dulces-con-chile.png"
+          "image": "./img/comida/pulparindo.jpg"
         },
         {
           "id": "comida-pelon-pelo-rico",
           "name": "Pelón Pelo Rico",
           "category": "comida-y-snacks",
           "subcategory": "Dulces con chile",
-          "image": "./img/comida/dulces-con-chile.png"
+          "image": "./img/comida/pelon-pelo-rico.jpg"
         },
         {
           "id": "comida-gomitas-enchiladas",
           "name": "Gomitas enchiladas",
           "category": "comida-y-snacks",
           "subcategory": "Dulces con chile",
-          "image": "./img/comida/dulces-con-chile.png"
+          "image": "./img/comida/gomitas-enchiladas.jpg"
         },
         {
           "id": "comida-tamarindos-con-chile",
           "name": "Tamarindos con chile",
           "category": "comida-y-snacks",
           "subcategory": "Dulces con chile",
-          "image": "./img/comida/dulces-con-chile.png"
+          "image": "./img/comida/tamarindos-con-chile.jpg"
         },
         {
           "id": "comida-dulces-de-chamoy",
           "name": "Dulces de chamoy",
           "category": "comida-y-snacks",
           "subcategory": "Dulces con chile",
-          "image": "./img/comida/dulces-con-chile.png"
+          "image": "./img/comida/dulces-de-chamoy.webp"
         },
         {
           "id": "comida-frutas-deshidratadas-con-chile",
@@ -1270,21 +1270,21 @@
           "name": "Ramen coreano Buldak (cualquier sabor)",
           "category": "comida-y-snacks",
           "subcategory": "Ramen y comida asiática",
-          "image": "./img/comida/ramen.png"
+          "image": "./img/comida/buldak.jpg"
         },
         {
           "id": "comida-ramen-shin-ramyun",
           "name": "Ramen Shin Ramyun",
           "category": "comida-y-snacks",
           "subcategory": "Ramen y comida asiática",
-          "image": "./img/comida/ramen.png"
+          "image": "./img/comida/ramen-shin.jpg"
         },
         {
           "id": "comida-ramen-jin-ramen",
           "name": "Ramen Jin Ramen",
           "category": "comida-y-snacks",
           "subcategory": "Ramen y comida asiática",
-          "image": "./img/comida/ramen.png"
+          "image": "./img/comida/ramen-jin.jpg"
         },
         {
           "id": "comida-ramen-japones",
@@ -1305,14 +1305,14 @@
           "name": "Tteokbokki",
           "category": "comida-y-snacks",
           "subcategory": "Ramen y comida asiática",
-          "image": "./img/comida/ramen.png"
+          "image": "./img/comida/tteokbokki.jpg"
         },
         {
           "id": "comida-jajangmyeon",
           "name": "Jajangmyeon",
           "category": "comida-y-snacks",
           "subcategory": "Ramen y comida asiática",
-          "image": "./img/comida/ramen.png"
+          "image": "./img/comida/jajangmyeon.jpg"
         },
         {
           "id": "comida-sopas-instantaneas-asiaticas",
@@ -1326,14 +1326,14 @@
           "name": "Algas tostadas",
           "category": "comida-y-snacks",
           "subcategory": "Ramen y comida asiática",
-          "image": "./img/comida/ramen.png"
+          "image": "./img/comida/algas-tostadas.jpg"
         },
         {
           "id": "comida-papas-fritas-de-sabores-asiaticos",
           "name": "Papas fritas de sabores asiáticos",
           "category": "comida-y-snacks",
           "subcategory": "Snacks y frituras asiáticas",
-          "image": "./img/comida/snacks.png"
+          "image": "./img/comida/papas-fritas-de-sabores-asiaticos.webp"
         },
         {
           "id": "comida-galletas-de-arroz",
@@ -1368,14 +1368,14 @@
           "name": "Mochis",
           "category": "comida-y-snacks",
           "subcategory": "Snacks y frituras asiáticas",
-          "image": "./img/comida/snacks.png"
+          "image": "./img/comida/mochis.jpg"
         },
         {
           "id": "comida-gomitas-japonesas-o-coreanas",
           "name": "Gomitas japonesas o coreanas",
           "category": "comida-y-snacks",
           "subcategory": "Snacks y frituras asiáticas",
-          "image": "./img/comida/snacks.png"
+          "image": "./img/comida/gomitas-coreanas.jpg"
         },
         {
           "id": "comida-dulces-asiaticos-para-probar-preferentemente-frutales-o-acidos",
@@ -1389,28 +1389,28 @@
           "name": "Ramune (cualquier sabor)",
           "category": "comida-y-snacks",
           "subcategory": "Bebidas asiáticas",
-          "image": "./img/comida/bebidas.png"
+          "image": "./img/comida/ramune.jpg"
         },
         {
           "id": "comida-milkis",
           "name": "Milkis",
           "category": "comida-y-snacks",
           "subcategory": "Bebidas asiáticas",
-          "image": "./img/comida/bebidas.png"
+          "image": "./img/comida/milkis.jpg"
         },
         {
           "id": "comida-bebidas-coreanas-de-frutas",
           "name": "Bebidas coreanas de frutas",
           "category": "comida-y-snacks",
           "subcategory": "Bebidas asiáticas",
-          "image": "./img/comida/bebidas.png"
+          "image": "./img/comida/bebidas-coreanas.webp"
         },
         {
           "id": "comida-bebidas-de-lichi",
           "name": "Bebidas de lichi",
           "category": "comida-y-snacks",
           "subcategory": "Bebidas asiáticas",
-          "image": "./img/comida/bebidas.png"
+          "image": "./img/comida/bebidas-de-lichi.jpg"
         },
         {
           "id": "comida-bebidas-de-uva",
@@ -1431,21 +1431,21 @@
           "name": "Bubble tea",
           "category": "comida-y-snacks",
           "subcategory": "Bebidas asiáticas",
-          "image": "./img/comida/bebidas.png"
+          "image": "./img/comida/bubble-tea.avif"
         },
         {
           "id": "comida-te-de-jazmin",
           "name": "Té de jazmín",
           "category": "comida-y-snacks",
           "subcategory": "Bebidas asiáticas",
-          "image": "./img/comida/bebidas.png"
+          "image": "./img/comida/te-de-jazmin.jpg"
         },
         {
           "id": "comida-bebidas-japonesas-y-coreanas-en-general",
           "name": "Bebidas japonesas y coreanas en general",
           "category": "comida-y-snacks",
           "subcategory": "Bebidas asiáticas",
-          "image": "./img/comida/bebidas.png"
+          "image": "./img/comida/bebidas-japonesas-y-coreanas-en-general.jpg"
         },
         {
           "id": "comida-cajitas-de-snacks-asiaticos",
@@ -1466,21 +1466,21 @@
           "name": "Paquetes de ramen de diferentes sabores",
           "category": "comida-y-snacks",
           "subcategory": "Regalos especiales de comida",
-          "image": "./img/comida/cajas.png"
+          "image": "./img/comida/paquetes-de-ramen-de-varios-sabores.jpg"
         },
         {
           "id": "comida-kits-de-comida-coreana-o-japonesa",
           "name": "Kits de comida coreana o japonesa",
           "category": "comida-y-snacks",
           "subcategory": "Regalos especiales de comida",
-          "image": "./img/comida/cajas.png"
+          "image": "./img/comida/kit-comida-coreana-japonesa.jpg"
         },
         {
           "id": "comida-cajas-sorpresa-de-productos-asiaticos",
           "name": "Cajas sorpresa de productos asiáticos",
           "category": "comida-y-snacks",
           "subcategory": "Regalos especiales de comida",
-          "image": "./img/comida/cajas.png"
+          "image": "./img/comida/caja-sorpresa-asiatica.webp"
         }
       ]
     },
